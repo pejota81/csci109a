@@ -1,0 +1,3 @@
+# Raw / large NSCG data files (exceed GitHub file size limits)
+notebooks/nscg_data/college_grads_2023.zip
+notebooks/nscg_data/pcg23Public/
