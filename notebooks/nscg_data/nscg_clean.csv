@@ -1,0 +1,1462 @@
+row_id,y,outcome,weight,degree,field_group,grad_year,years_since_grad,us_school,age_at_grad,no_ba_record,years_ba_to_degree,ba_field_group,parent_ed,sex,race,born_us,salary,very_satisfied
+151,1,"FT, degree-related",70.4637,Master's,CS,2020,3,1,30,0,7.0,Engineering,Below bachelor's,Female,Hispanic,US-born,92000.0,1.0
+721,1,"FT, degree-related",2716.2845,Master's,CS,2018,5,1,24,0,4.0,Other field,Graduate,Male,Asian,Foreign-born,190550.0,0.0
+1075,1,"FT, degree-related",24.3938,Master's,CS,2018,5,1,38,0,17.0,Other field,Graduate,Male,White,US-born,235000.0,0.0
+1170,1,"FT, degree-related",159.9455,Master's,CS,2020,3,1,28,0,8.0,Computer/math,Graduate,Male,White,US-born,200000.0,0.0
+1269,1,"FT, degree-related",356.0695,Master's,Stats/OR/Applied math,2018,5,1,29,0,9.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,101000.0,1.0
+1737,1,"FT, degree-related",318.6776,Master's,CS,2018,5,1,28,0,7.0,Engineering,Bachelor's,Female,Asian,Foreign-born,121000.0,0.0
+2325,1,"FT, degree-related",184.8998,Master's,CS,2020,3,1,48,0,17.0,Computer/math,Below bachelor's,Male,White,US-born,86000.0,1.0
+2432,1,"FT, degree-related",641.1326,Master's,CS,2020,3,1,30,0,8.0,Other field,Graduate,Male,White,US-born,110000.0,1.0
+3544,1,"FT, degree-related",49.3332,Master's,CS,2019,4,1,28,0,7.0,Computer/math,Graduate,Male,Asian,Foreign-born,139000.0,1.0
+3548,1,"FT, degree-related",284.6732,Master's,CS,2018,5,1,48,0,21.0,Engineering,Below bachelor's,Male,Hispanic,Foreign-born,150000.0,0.0
+3564,1,"FT, degree-related",80.1155,Master's,CS,2022,1,1,36,0,15.0,Other field,Bachelor's,Female,Hispanic,US-born,73000.0,1.0
+3743,0,Part-time,151.0063,Master's,Stats/OR/Applied math,2022,1,1,30,0,8.0,Computer/math,Graduate,Male,White,US-born,10000.0,0.0
+3831,1,"FT, degree-related",47.9181,Master's,CS,2018,5,1,30,0,7.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,100000.0,0.0
+4129,1,"FT, degree-related",25.8553,Master's,CS,2020,3,1,36,0,14.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,101000.0,0.0
+4368,1,"FT, degree-related",166.626,Master's,CS,2018,5,1,27,0,5.0,Engineering,Bachelor's,Male,White,US-born,125000.0,1.0
+4418,1,"FT, degree-related",283.8147,Master's,CS,2019,4,1,43,0,19.0,Other field,Bachelor's,Male,Hispanic,US-born,62000.0,0.0
+4976,1,"FT, degree-related",126.5028,Master's,CS,2021,2,1,32,0,11.0,Other field,Below bachelor's,Female,Black,US-born,88520.0,1.0
+5683,1,"FT, degree-related",198.4206,Master's,CS,2018,5,1,31,0,10.0,Engineering,Bachelor's,Female,Asian,Foreign-born,70000.0,1.0
+5771,1,"FT, degree-related",48.113,Master's,CS,2018,5,1,32,0,9.0,Engineering,Graduate,Male,Asian,Foreign-born,230000.0,0.0
+5833,1,"FT, degree-related",224.3692,Master's,CS,2018,5,1,25,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,125500.0,1.0
+5931,1,"FT, degree-related",147.4388,Master's,CS,2020,3,1,33,0,6.0,Other field,Below bachelor's,Male,White,US-born,90012.0,1.0
+6177,1,"FT, degree-related",67.4889,Master's,Stats/OR/Applied math,2019,4,1,29,0,6.0,Engineering,Bachelor's,Male,White,US-born,83200.0,0.0
+6555,1,"FT, degree-related",250.0304,Master's,CS,2018,5,1,31,0,9.0,Computer/math,Below bachelor's,Male,White,US-born,110000.0,0.0
+6704,0,Unemployed,3119.8485,Master's,CS,2018,5,1,43,0,13.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,,
+7644,1,"FT, degree-related",153.3463,Master's,CS,2018,5,1,26,0,4.0,Other field,Below bachelor's,Male,White,US-born,141087.0,1.0
+7713,1,"FT, degree-related",21.4127,Master's,CS,2019,4,1,30,0,8.0,Engineering,Graduate,Male,White,US-born,125000.0,1.0
+8603,1,"FT, degree-related",144.3827,Master's,CS,2022,1,1,35,0,9.0,Engineering,Below bachelor's,Male,White,US-born,118000.0,0.0
+8716,1,"FT, degree-related",17.5681,Master's,CS,2018,5,1,27,0,5.0,Computer/math,Graduate,Male,Asian,Foreign-born,110000.0,0.0
+9147,0,Part-time,18.7416,Master's,CS,2018,5,1,25,0,4.0,Other field,Graduate,Male,Asian,Foreign-born,25000.0,0.0
+10075,1,"FT, degree-related",35.6086,Master's,CS,2021,2,1,37,0,16.0,Engineering,Graduate,Male,Asian,US-born,205000.0,0.0
+10117,1,"FT, degree-related",222.0513,Master's,Stats/OR/Applied math,2019,4,1,43,0,22.0,Other field,Graduate,Female,Other/multiple,US-born,167000.0,1.0
+10630,1,"FT, degree-related",88.5138,Bachelor's,CS,2020,3,1,30,0,9.0,Other field,Not applicable,Male,Asian,Foreign-born,90000.0,0.0
+10745,1,"FT, degree-related",224.1206,Master's,CS,2019,4,1,41,0,19.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,90000.0,0.0
+10796,1,"FT, degree-related",310.6755,Master's,CS,2019,4,1,36,0,12.0,Other field,Bachelor's,Male,Other/multiple,US-born,65000.0,0.0
+10860,1,"FT, degree-related",44.1915,Master's,CS,2021,2,1,33,0,10.0,Other field,Below bachelor's,Female,Asian,Foreign-born,90000.0,1.0
+11468,1,"FT, degree-related",108.1333,Master's,CS,2021,2,1,31,0,9.0,Other field,Graduate,Male,Other/multiple,US-born,153000.0,1.0
+11541,1,"FT, degree-related",64.7737,Master's,CS,2022,1,1,38,0,17.0,Other field,Graduate,Male,Asian,Foreign-born,180000.0,1.0
+12300,1,"FT, degree-related",219.6105,Master's,CS,2018,5,1,47,0,5.0,Computer/math,Graduate,Male,White,US-born,90000.0,1.0
+12493,1,"FT, degree-related",136.7039,Master's,CS,2018,5,1,28,0,7.0,Other field,Below bachelor's,Female,White,US-born,182000.0,0.0
+12512,0,Part-time,111.4057,Master's,CS,2022,1,1,33,0,12.0,Other field,Below bachelor's,Male,Asian,US-born,139100.0,0.0
+13107,1,"FT, degree-related",383.1908,Bachelor's,CS,2019,4,0,26,0,5.0,Other field,Graduate,Male,Asian,Foreign-born,150000.0,1.0
+13356,1,"FT, degree-related",1030.7806,Master's,Stats/OR/Applied math,2022,1,1,30,0,8.0,Other field,Graduate,Female,White,US-born,175000.0,0.0
+13535,1,"FT, degree-related",178.4807,Master's,CS,2018,5,1,29,0,7.0,Computer/math,Below bachelor's,Male,White,US-born,125938.0,0.0
+14079,1,"FT, degree-related",2138.1652,Master's,CS,2018,5,1,26,0,5.0,Other field,Graduate,Female,White,US-born,54000.0,1.0
+16321,1,"FT, degree-related",213.9077,Master's,CS,2019,4,1,26,0,5.0,Engineering,Graduate,Male,Asian,US-born,170000.0,1.0
+16806,1,"FT, degree-related",106.8725,Master's,CS,2018,5,1,46,0,18.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,186950.0,1.0
+16946,0,Part-time,1974.5368,Bachelor's,CS,2022,1,1,54,0,16.0,Computer/math,Below bachelor's,Male,White,US-born,8000.0,0.0
+16955,1,"FT, degree-related",23.7184,Master's,CS,2022,1,1,43,0,15.0,Computer/math,Below bachelor's,Male,White,US-born,109000.0,0.0
+17282,1,"FT, degree-related",28.5228,Master's,Stats/OR/Applied math,2019,4,1,30,0,8.0,Engineering,Graduate,Male,Black,Foreign-born,126000.0,0.0
+17583,1,"FT, degree-related",1067.8202,Bachelor's,CS,2018,5,1,30,0,7.0,Other field,Below bachelor's,Male,White,US-born,160000.0,0.0
+17618,1,"FT, degree-related",274.2961,Master's,CS,2018,5,1,28,0,4.0,Computer/math,Below bachelor's,Male,White,US-born,140000.0,0.0
+17821,1,"FT, degree-related",51.3238,Master's,CS,2019,4,1,27,0,6.0,Engineering,Graduate,Female,Asian,US-born,110000.0,0.0
+17936,1,"FT, degree-related",132.4113,Master's,CS,2019,4,1,40,0,15.0,Computer/math,Bachelor's,Male,White,US-born,60000.0,1.0
+18110,1,"FT, degree-related",1922.8273,Master's,CS,2018,5,1,25,0,3.0,Other field,Bachelor's,Female,Asian,Foreign-born,90000.0,0.0
+18178,1,"FT, degree-related",142.0579,Master's,CS,2020,3,1,30,0,9.0,Computer/math,Graduate,Male,Asian,Foreign-born,197500.0,0.0
+18211,1,"FT, degree-related",258.9437,Master's,CS,2018,5,1,26,0,4.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,132500.0,1.0
+18312,1,"FT, degree-related",27.9572,Master's,CS,2021,2,1,29,0,7.0,Other field,Below bachelor's,Female,Black,US-born,68880.0,0.0
+18547,1,"FT, degree-related",123.4968,Master's,CS,2020,3,1,31,0,9.0,Engineering,Graduate,Male,White,US-born,200000.0,1.0
+18623,1,"FT, degree-related",108.7598,Master's,CS,2018,5,1,25,0,3.0,Engineering,Graduate,Male,Asian,Foreign-born,180000.0,1.0
+18809,1,"FT, degree-related",71.2888,Master's,Stats/OR/Applied math,2021,2,1,27,0,5.0,Other field,Below bachelor's,Male,White,US-born,197500.0,0.0
+19354,1,"FT, degree-related",25.0457,Master's,Stats/OR/Applied math,2018,5,1,31,0,10.0,Computer/math,Below bachelor's,Male,White,US-born,134000.0,1.0
+19544,1,"FT, degree-related",43.0653,Master's,CS,2020,3,1,32,0,11.0,Engineering,Graduate,Male,Asian,Foreign-born,150000.0,1.0
+19556,0,Part-time,35.2226,Master's,CS,2019,4,1,30,0,8.0,Computer/math,Graduate,Female,Asian,Foreign-born,28000.0,0.0
+20018,1,"FT, degree-related",93.6382,Master's,CS,2018,5,1,32,0,9.0,Computer/math,Bachelor's,Male,White,US-born,213000.0,1.0
+20073,0,Unemployed,11.9688,Master's,CS,2022,1,1,30,0,9.0,Other field,Graduate,Female,White,US-born,,
+20324,1,"FT, degree-related",323.322,Master's,CS,2018,5,1,24,0,2.0,Computer/math,Graduate,Male,White,US-born,140000.0,0.0
+20659,1,"FT, degree-related",94.2608,Master's,CS,2018,5,1,23,0,2.0,Computer/math,Graduate,Male,Asian,US-born,125000.0,1.0
+20834,1,"FT, degree-related",44.4483,Master's,CS,2020,3,1,31,0,7.0,Other field,Below bachelor's,Female,White,US-born,101500.0,0.0
+20924,1,"FT, degree-related",152.8082,Master's,CS,2021,2,1,34,0,12.0,Other field,Below bachelor's,Male,White,US-born,140000.0,0.0
+21049,1,"FT, degree-related",730.912,Master's,CS,2018,5,1,55,0,7.0,Other field,Bachelor's,Female,White,US-born,95000.0,0.0
+21237,1,"FT, degree-related",316.6993,Master's,CS,2021,2,1,27,0,5.0,Engineering,Graduate,Female,Asian,Foreign-born,104000.0,0.0
+21272,1,"FT, degree-related",219.5407,Master's,Stats/OR/Applied math,2018,5,1,29,0,8.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,121700.0,0.0
+22068,1,"FT, degree-related",2546.0626,Master's,CS,2020,3,1,26,0,4.0,Other field,Bachelor's,Male,White,US-born,65000.0,1.0
+22329,1,"FT, degree-related",313.0002,Master's,CS,2020,3,1,27,0,4.0,Computer/math,Graduate,Male,White,US-born,107000.0,1.0
+22444,1,"FT, degree-related",194.8732,Master's,CS,2022,1,1,31,0,9.0,Computer/math,Bachelor's,Male,White,US-born,160000.0,0.0
+22453,1,"FT, degree-related",1028.4072,Master's,CS,2021,2,1,52,0,27.0,Other field,Below bachelor's,Female,Other/multiple,US-born,142000.0,0.0
+22475,0,Unemployed,69.1931,Master's,CS,2018,5,1,24,0,10.0,Other field,Below bachelor's,Male,Asian,Foreign-born,,
+22688,1,"FT, degree-related",91.1634,Master's,CS,2018,5,1,26,0,5.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,158000.0,0.0
+22769,1,"FT, degree-related",35.5002,Master's,CS,2022,1,1,33,0,11.0,Engineering,Bachelor's,Male,White,US-born,84233.0,1.0
+23109,1,"FT, degree-related",93.1555,Master's,CS,2019,4,1,25,0,5.0,Computer/math,Graduate,Male,White,US-born,170000.0,0.0
+23260,0,Part-time,86.2833,Master's,CS,2018,5,1,23,0,2.0,Other field,Graduate,Male,Asian,US-born,10000.0,0.0
+23385,1,"FT, degree-related",22.8516,Master's,CS,2022,1,1,27,0,8.0,Engineering,Graduate,Male,Asian,US-born,174000.0,0.0
+23414,1,"FT, degree-related",68.5433,Master's,CS,2021,2,1,27,0,6.0,Engineering,Graduate,Male,White,US-born,160000.0,1.0
+23511,1,"FT, degree-related",120.543,Master's,CS,2019,4,1,35,0,9.0,Engineering,Bachelor's,Male,Hispanic,Foreign-born,165000.0,0.0
+23816,1,"FT, degree-related",4671.8509,Master's,CS,2020,3,1,27,0,4.0,Other field,Below bachelor's,Male,Hispanic,US-born,127500.0,1.0
+24076,1,"FT, degree-related",1194.1533,Master's,CS,2022,1,1,28,0,7.0,Other field,Below bachelor's,Female,Hispanic,US-born,87000.0,0.0
+24193,1,"FT, degree-related",35.5719,Master's,CS,2020,3,1,28,0,7.0,Other field,Graduate,Female,White,Foreign-born,102650.0,1.0
+24291,1,"FT, degree-related",324.8787,Master's,CS,2018,5,1,26,0,4.0,Computer/math,Bachelor's,Male,White,US-born,160000.0,1.0
+24941,1,"FT, degree-related",1884.8425,Master's,CS,2019,4,1,24,0,3.0,Other field,Below bachelor's,Male,Hispanic,US-born,42000.0,0.0
+24997,1,"FT, degree-related",28.1858,Master's,Stats/OR/Applied math,2020,3,1,30,0,7.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,170000.0,0.0
+25104,1,"FT, degree-related",164.7848,Master's,Stats/OR/Applied math,2018,5,1,27,0,6.0,Other field,Bachelor's,Female,Asian,Foreign-born,183300.0,0.0
+25113,1,"FT, degree-related",2254.1303,Master's,CS,2018,5,1,32,0,11.0,Engineering,Below bachelor's,Male,Hispanic,Foreign-born,197000.0,0.0
+25649,0,Part-time,56.5444,Master's,CS,2021,2,1,28,0,7.0,Engineering,Below bachelor's,Male,Black,Foreign-born,120000.0,1.0
+25719,1,"FT, degree-related",33.1512,Master's,CS,2019,4,1,28,0,7.0,Other field,Below bachelor's,Female,White,US-born,50000.0,0.0
+25829,1,"FT, degree-related",70.9656,Master's,CS,2020,3,1,27,0,5.0,Other field,Below bachelor's,Male,Hispanic,US-born,52000.0,0.0
+26083,1,"FT, degree-related",93.2186,Master's,CS,2018,5,1,31,0,8.0,Computer/math,Graduate,Male,Black,US-born,159000.0,0.0
+26092,1,"FT, degree-related",123.4169,Master's,CS,2021,2,1,31,0,8.0,Computer/math,Bachelor's,Male,Black,US-born,83000.0,1.0
+26526,1,"FT, degree-related",939.5504,Master's,CS,2018,5,1,27,0,6.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,190000.0,1.0
+26539,1,"FT, degree-related",222.2056,Master's,CS,2021,2,1,33,0,13.0,Engineering,Bachelor's,Male,Asian,Foreign-born,165000.0,0.0
+27244,1,"FT, degree-related",133.203,Master's,CS,2022,1,1,29,0,7.0,Engineering,Graduate,Male,Hispanic,US-born,82300.0,0.0
+27491,1,"FT, degree-related",134.3048,Master's,CS,2020,3,1,29,0,8.0,Engineering,Below bachelor's,Male,Hispanic,US-born,152000.0,0.0
+27653,1,"FT, degree-related",158.3361,Master's,CS,2022,1,1,27,0,6.0,Engineering,Bachelor's,Male,White,US-born,130000.0,0.0
+27672,1,"FT, degree-related",172.1287,Master's,CS,2021,2,1,27,0,6.0,Other field,Graduate,Female,White,US-born,120000.0,1.0
+27779,1,"FT, degree-related",156.071,Master's,CS,2018,5,1,28,0,7.0,Other field,Below bachelor's,Female,Black,Foreign-born,195000.0,1.0
+27791,1,"FT, degree-related",390.025,Master's,CS,2021,2,1,29,0,6.0,Other field,Graduate,Male,White,US-born,115000.0,0.0
+28065,1,"FT, degree-related",57.4817,Master's,Stats/OR/Applied math,2020,3,1,30,0,6.0,Computer/math,Below bachelor's,Male,White,US-born,237000.0,1.0
+28223,1,"FT, degree-related",24.713,Master's,CS,2022,1,1,36,0,15.0,Other field,Graduate,Male,White,US-born,84000.0,0.0
+28901,0,"FT, not related",76.6939,Bachelor's,CS,2018,5,1,29,0,7.0,Other field,Bachelor's,Male,Black,US-born,128000.0,0.0
+29299,1,"FT, degree-related",135.3494,Master's,CS,2022,1,1,30,0,8.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,21000.0,0.0
+29431,1,"FT, degree-related",27.5376,Master's,CS,2018,5,1,23,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,220000.0,1.0
+29519,0,Part-time,53.784,Master's,CS,2019,4,1,30,0,6.0,Computer/math,Below bachelor's,Male,White,Foreign-born,50000.0,1.0
+29635,0,Unemployed,57.1718,Master's,CS,2022,1,1,40,0,18.0,Engineering,Graduate,Male,Hispanic,Foreign-born,,
+30156,1,"FT, degree-related",60.867,Master's,CS,2018,5,1,25,0,3.0,Computer/math,Graduate,Male,White,US-born,190000.0,0.0
+30263,1,"FT, degree-related",59.3626,Master's,CS,2021,2,1,27,0,5.0,Other field,Bachelor's,Male,White,US-born,69700.0,1.0
+30765,1,"FT, degree-related",83.8389,Master's,Stats/OR/Applied math,2021,2,1,29,0,10.0,Other field,Graduate,Male,White,Foreign-born,152400.0,1.0
+31660,1,"FT, degree-related",74.216,Master's,CS,2022,1,1,29,1,,No BA record,Graduate,Male,Asian,Foreign-born,180000.0,1.0
+31790,1,"FT, degree-related",132.3674,Master's,CS,2021,2,1,29,0,5.0,Computer/math,Graduate,Male,Asian,Foreign-born,150000.0,0.0
+32447,1,"FT, degree-related",37.6194,Master's,CS,2021,2,1,30,0,7.0,Engineering,Graduate,Male,White,US-born,106000.0,0.0
+32693,1,"FT, degree-related",132.5696,Master's,CS,2019,4,1,26,0,4.0,Computer/math,Graduate,Male,White,US-born,155000.0,1.0
+33065,1,"FT, degree-related",267.0346,Master's,CS,2019,4,1,25,0,5.0,Computer/math,Below bachelor's,Male,White,US-born,100000.0,1.0
+33187,1,"FT, degree-related",74.4398,Master's,CS,2021,2,1,49,0,28.0,Other field,Bachelor's,Female,White,US-born,90000.0,0.0
+33193,1,"FT, degree-related",134.1037,Master's,Stats/OR/Applied math,2022,1,1,32,0,11.0,Engineering,Graduate,Female,White,US-born,97500.0,0.0
+33210,1,"FT, degree-related",23.3067,Master's,CS,2022,1,1,35,0,14.0,Engineering,Graduate,Male,White,Foreign-born,155000.0,1.0
+33520,0,Part-time,250.2612,Master's,CS,2021,2,1,59,1,,No BA record,Graduate,Female,White,Foreign-born,95000.0,0.0
+33678,1,"FT, degree-related",143.6803,Master's,CS,2019,4,1,27,0,4.0,Engineering,Graduate,Male,Asian,US-born,151000.0,0.0
+34005,0,Unemployed,428.2944,Master's,CS,2018,5,1,46,0,2.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,,
+34065,1,"FT, degree-related",52.7661,Master's,CS,2019,4,1,23,0,2.0,Other field,Bachelor's,Male,Other/multiple,US-born,96300.0,0.0
+34221,1,"FT, degree-related",274.775,Master's,CS,2020,3,1,24,0,3.0,Other field,Bachelor's,Female,Asian,US-born,80000.0,1.0
+34524,1,"FT, degree-related",47.0389,Master's,CS,2018,5,1,25,0,4.0,Engineering,Bachelor's,Male,White,US-born,68000.0,1.0
+34794,1,"FT, degree-related",115.6905,Master's,CS,2021,2,1,29,0,8.0,Other field,Graduate,Female,White,US-born,127000.0,0.0
+35224,1,"FT, degree-related",42.812,Master's,CS,2019,4,1,29,0,9.0,Other field,Below bachelor's,Female,White,US-born,110000.0,1.0
+35339,1,"FT, degree-related",257.995,Master's,CS,2021,2,1,37,0,15.0,Other field,Bachelor's,Male,Asian,US-born,180000.0,0.0
+35346,1,"FT, degree-related",222.6112,Master's,CS,2018,5,1,25,0,4.0,Other field,Graduate,Female,White,US-born,97680.0,1.0
+35371,1,"FT, degree-related",215.4401,Master's,CS,2021,2,1,27,0,6.0,Computer/math,Bachelor's,Male,White,US-born,190000.0,1.0
+35412,0,Part-time,340.6438,Master's,CS,2020,3,1,27,0,6.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,45000.0,0.0
+35489,1,"FT, degree-related",700.7773,Master's,CS,2020,3,1,25,0,5.0,Engineering,Graduate,Female,Black,Foreign-born,189000.0,0.0
+35887,1,"FT, degree-related",92.2208,Master's,CS,2018,5,0,25,0,3.0,Computer/math,Below bachelor's,Male,White,Foreign-born,185000.0,0.0
+36069,1,"FT, degree-related",376.8686,Master's,CS,2022,1,1,28,0,7.0,Engineering,Graduate,Male,Asian,Foreign-born,130000.0,0.0
+36199,1,"FT, degree-related",160.111,Master's,CS,2021,2,1,25,0,4.0,Computer/math,Bachelor's,Female,White,US-born,90950.0,0.0
+36217,1,"FT, degree-related",162.3893,Master's,CS,2020,3,1,24,0,3.0,Other field,Bachelor's,Male,White,US-born,76000.0,0.0
+36242,1,"FT, degree-related",82.4294,Master's,Stats/OR/Applied math,2020,3,1,26,0,5.0,Other field,Graduate,Male,Asian,Foreign-born,115000.0,0.0
+36244,1,"FT, degree-related",206.4543,Master's,CS,2018,5,1,29,0,7.0,Engineering,Bachelor's,Female,Black,US-born,195000.0,0.0
+36251,0,"FT, not related",167.123,Master's,CS,2018,5,1,24,0,2.0,Computer/math,Bachelor's,Male,White,US-born,30000.0,0.0
+36639,1,"FT, degree-related",29.4381,Master's,CS,2021,2,1,36,0,15.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,120000.0,1.0
+36856,1,"FT, degree-related",60.79,Master's,Stats/OR/Applied math,2019,4,1,29,0,4.0,Other field,Graduate,Male,White,US-born,30000.0,0.0
+36889,1,"FT, degree-related",153.4432,Master's,CS,2019,4,1,26,0,4.0,Engineering,Graduate,Male,Asian,Foreign-born,124000.0,0.0
+37212,1,"FT, degree-related",69.5665,Master's,CS,2019,4,1,25,0,3.0,Computer/math,Bachelor's,Male,Asian,US-born,98000.0,0.0
+37444,1,"FT, degree-related",2280.8854,Master's,CS,2020,3,1,38,0,16.0,Other field,Bachelor's,Male,White,US-born,180000.0,0.0
+37488,1,"FT, degree-related",4106.9454,Master's,CS,2018,5,1,34,0,3.0,Other field,Graduate,Female,Black,US-born,94500.0,1.0
+37511,1,"FT, degree-related",42.4568,Master's,CS,2019,4,1,29,0,5.0,Engineering,Below bachelor's,Female,Hispanic,Foreign-born,218400.0,0.0
+37743,1,"FT, degree-related",23.4992,Master's,CS,2018,5,1,27,0,5.0,Other field,Below bachelor's,Female,White,US-born,96000.0,1.0
+37853,1,"FT, degree-related",36.6429,Master's,CS,2022,1,1,30,0,8.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,85000.0,0.0
+38211,1,"FT, degree-related",171.9459,Master's,CS,2020,3,1,28,0,6.0,Other field,Bachelor's,Female,Hispanic,Foreign-born,96000.0,0.0
+38494,0,Unemployed,65.3676,Master's,Stats/OR/Applied math,2022,1,1,30,0,9.0,Engineering,Graduate,Male,White,US-born,,
+38535,1,"FT, degree-related",162.4165,Master's,CS,2021,2,1,28,0,7.0,Computer/math,Below bachelor's,Male,White,US-born,110000.0,0.0
+38814,1,"FT, degree-related",106.7706,Master's,CS,2019,4,1,24,0,3.0,Other field,Graduate,Male,White,US-born,72000.0,0.0
+38826,1,"FT, degree-related",75.3167,Master's,CS,2018,5,1,33,0,9.0,Other field,Below bachelor's,Female,White,Foreign-born,120000.0,1.0
+38843,1,"FT, degree-related",671.5451,Master's,CS,2022,1,1,26,0,5.0,Other field,Graduate,Male,Asian,US-born,175000.0,1.0
+39062,1,"FT, degree-related",103.7928,Master's,CS,2018,5,1,23,0,1.0,Engineering,Graduate,Male,White,US-born,215000.0,0.0
+39180,1,"FT, degree-related",114.2027,Master's,CS,2018,5,1,26,0,5.0,Other field,Bachelor's,Female,Asian,Foreign-born,72000.0,0.0
+39206,1,"FT, degree-related",25.8055,Master's,Stats/OR/Applied math,2018,5,1,29,0,7.0,Computer/math,Graduate,Male,Asian,Foreign-born,162660.0,1.0
+39505,1,"FT, degree-related",1373.7788,Bachelor's,CS,2019,4,1,29,0,6.0,Other field,Bachelor's,Male,White,US-born,90000.0,1.0
+39688,1,"FT, degree-related",18.7866,Master's,CS,2022,1,1,44,0,23.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,225000.0,0.0
+39745,1,"FT, degree-related",51.309,Master's,CS,2022,1,1,35,0,14.0,Engineering,Graduate,Male,Asian,Foreign-born,135000.0,0.0
+39926,1,"FT, degree-related",2976.7338,Master's,CS,2022,1,1,40,0,22.0,Other field,Graduate,Female,Asian,Foreign-born,97602.0,0.0
+39976,1,"FT, degree-related",114.2906,Master's,CS,2018,5,1,26,0,5.0,Computer/math,Graduate,Male,Asian,Foreign-born,150000.0,1.0
+40090,1,"FT, degree-related",97.6358,Master's,CS,2019,4,1,23,0,2.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,132500.0,1.0
+40335,1,"FT, degree-related",1241.9539,Master's,CS,2018,5,1,22,0,2.0,Other field,Bachelor's,Female,White,US-born,74000.0,1.0
+40425,1,"FT, degree-related",179.2943,Master's,Stats/OR/Applied math,2018,5,1,23,0,2.0,Computer/math,Graduate,Female,White,US-born,144500.0,1.0
+40813,0,Part-time,130.9715,Master's,CS,2021,2,1,28,0,7.0,Other field,Below bachelor's,Male,Asian,Foreign-born,25000.0,0.0
+40858,1,"FT, degree-related",712.4807,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Other/multiple,US-born,200000.0,0.0
+40868,1,"FT, degree-related",496.8204,Master's,CS,2019,4,1,22,0,1.0,Other field,Graduate,Female,Hispanic,US-born,93150.0,1.0
+40981,1,"FT, degree-related",533.3521,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,White,US-born,100000.0,0.0
+40987,0,"FT, not related",111.0021,Bachelor's,CS,2018,5,1,27,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,45000.0,0.0
+40990,1,"FT, degree-related",85.9796,Master's,Stats/OR/Applied math,2018,5,1,35,0,13.0,Engineering,Graduate,Male,White,US-born,154500.0,1.0
+41228,1,"FT, degree-related",84.7034,Master's,Stats/OR/Applied math,2020,3,1,26,0,5.0,Computer/math,Graduate,Female,White,US-born,113000.0,0.0
+41242,1,"FT, degree-related",137.1217,Master's,CS,2020,3,1,35,0,5.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,78750.0,0.0
+41509,1,"FT, degree-related",310.4944,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,145000.0,0.0
+41599,1,"FT, degree-related",392.0602,Master's,CS,2019,4,1,22,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,120000.0,0.0
+41708,1,"FT, degree-related",692.0972,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,32000.0,0.0
+41984,1,"FT, degree-related",46.34,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,171000.0,0.0
+42069,1,"FT, degree-related",38.2482,Master's,CS,2019,4,1,25,0,2.0,Computer/math,Below bachelor's,Male,White,Foreign-born,110000.0,0.0
+42191,1,"FT, degree-related",133.5831,Bachelor's,CS,2019,4,0,28,0,0.0,Computer/math,Bachelor's,Female,White,Foreign-born,150000.0,0.0
+42251,1,"FT, degree-related",168.7923,Master's,CS,2021,2,1,24,0,3.0,Other field,Bachelor's,Male,White,US-born,75000.0,1.0
+42269,1,"FT, degree-related",4274.5558,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,White,US-born,182000.0,1.0
+42323,0,Part-time,631.9372,Master's,Stats/OR/Applied math,2018,5,1,24,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,32000.0,1.0
+42328,0,Part-time,566.2201,Bachelor's,CS,2019,4,1,26,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,92000.0,0.0
+42453,1,"FT, degree-related",1950.2467,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,Foreign-born,85000.0,0.0
+42486,1,"FT, degree-related",382.8994,Bachelor's,CS,2020,3,1,26,0,2.0,Other field,Below bachelor's,Male,Asian,Foreign-born,150000.0,1.0
+42594,1,"FT, degree-related",4461.1951,Master's,CS,2019,4,1,21,0,1.0,Computer/math,Below bachelor's,Male,White,US-born,128000.0,0.0
+42723,1,"FT, degree-related",173.6394,Master's,CS,2022,1,1,51,0,27.0,Other field,Graduate,Female,White,US-born,60000.0,1.0
+42825,1,"FT, degree-related",55.7107,Master's,CS,2018,5,1,28,0,6.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,350000.0,0.0
+42887,0,"FT, not related",291.2446,Master's,Stats/OR/Applied math,2018,5,1,23,0,2.0,Computer/math,Graduate,Female,Asian,US-born,40955.0,0.0
+42964,1,"FT, degree-related",219.3362,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,108000.0,0.0
+42982,1,"FT, degree-related",898.8351,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,White,US-born,70000.0,0.0
+43020,1,"FT, degree-related",447.4001,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,42000.0,1.0
+43087,1,"FT, degree-related",54.0944,Master's,Stats/OR/Applied math,2019,4,1,28,0,7.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,200000.0,0.0
+43152,1,"FT, degree-related",1771.7486,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,120000.0,1.0
+43307,0,Unemployed,6223.7164,Bachelor's,CS,2019,4,1,26,0,0.0,Computer/math,Graduate,Female,White,US-born,,
+43475,1,"FT, degree-related",2056.353,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,76000.0,0.0
+43476,1,"FT, degree-related",1069.3815,Master's,CS,2018,5,1,26,0,5.0,Engineering,Bachelor's,Male,Asian,Foreign-born,204000.0,0.0
+43750,1,"FT, degree-related",163.5925,Master's,CS,2019,4,1,25,0,2.0,Computer/math,Bachelor's,Male,Asian,US-born,140000.0,1.0
+43772,1,"FT, degree-related",108.7974,Master's,Stats/OR/Applied math,2018,5,1,26,0,5.0,Computer/math,Graduate,Female,White,US-born,140000.0,1.0
+43776,1,"FT, degree-related",119.5097,Master's,CS,2022,1,1,29,0,7.0,Engineering,Graduate,Male,White,US-born,105000.0,0.0
+43839,1,"FT, degree-related",195.822,Master's,CS,2021,2,1,27,0,4.0,Other field,Below bachelor's,Female,Other/multiple,US-born,120000.0,1.0
+43894,1,"FT, degree-related",220.8855,Master's,CS,2021,2,1,25,0,4.0,Engineering,Graduate,Male,Asian,US-born,135000.0,0.0
+43951,0,Part-time,1254.5299,Bachelor's,CS,2019,4,1,27,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,1800.0,0.0
+43973,1,"FT, degree-related",50.3282,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Not applicable,Male,Other/multiple,US-born,33280.0,1.0
+44091,0,Unemployed,420.8982,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,,
+44139,1,"FT, degree-related",43.7912,Master's,CS,2022,1,1,29,0,7.0,Computer/math,Bachelor's,Female,Hispanic,US-born,81660.0,1.0
+44141,1,"FT, degree-related",122.6985,Bachelor's,CS,2018,5,0,23,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,118000.0,1.0
+44146,1,"FT, degree-related",83.8382,Master's,CS,2020,3,1,23,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,162000.0,1.0
+44221,1,"FT, degree-related",296.2279,Master's,CS,2019,4,1,27,0,4.0,Computer/math,Below bachelor's,Female,Asian,US-born,150000.0,0.0
+44242,1,"FT, degree-related",386.1847,Master's,CS,2019,4,1,26,0,4.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,215000.0,0.0
+44252,1,"FT, degree-related",242.7663,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,180000.0,0.0
+44287,1,"FT, degree-related",69.9759,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Not applicable,Male,Asian,US-born,135000.0,0.0
+44313,1,"FT, degree-related",212.7636,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Asian,US-born,134000.0,0.0
+44314,1,"FT, degree-related",82.509,Master's,CS,2018,5,1,25,0,4.0,Engineering,Bachelor's,Male,Asian,Foreign-born,170000.0,1.0
+44451,1,"FT, degree-related",1020.1857,Master's,CS,2022,1,1,27,0,5.0,Computer/math,Graduate,Male,White,Foreign-born,188000.0,0.0
+44460,1,"FT, degree-related",950.8914,Master's,CS,2018,5,1,41,0,18.0,Engineering,Bachelor's,Male,Hispanic,Foreign-born,190000.0,0.0
+44562,1,"FT, degree-related",115.2301,Master's,Stats/OR/Applied math,2021,2,1,35,0,12.0,Other field,Bachelor's,Male,White,US-born,76000.0,1.0
+44581,1,"FT, degree-related",447.8465,Bachelor's,CS,2018,5,1,26,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,88000.0,1.0
+44663,1,"FT, degree-related",69.9491,Master's,CS,2018,5,1,24,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,100000.0,1.0
+44726,1,"FT, degree-related",74.6514,Master's,CS,2022,1,1,39,0,16.0,Other field,Bachelor's,Male,White,US-born,79000.0,0.0
+44767,1,"FT, degree-related",450.1612,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,152000.0,0.0
+44885,1,"FT, degree-related",122.0861,Master's,CS,2018,5,1,22,0,1.0,Engineering,Graduate,Male,Other/multiple,US-born,160000.0,1.0
+45039,1,"FT, degree-related",995.1887,Bachelor's,CS,2018,5,1,30,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,260000.0,0.0
+45095,1,"FT, degree-related",76.2484,Bachelor's,Stats/OR/Applied math,2022,1,1,30,0,6.0,Other field,Below bachelor's,Male,White,US-born,57000.0,1.0
+45295,0,"FT, not related",1407.6171,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,31000.0,0.0
+45354,1,"FT, degree-related",46.7778,Bachelor's,Stats/OR/Applied math,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,76000.0,1.0
+45358,1,"FT, degree-related",69.142,Master's,CS,2018,5,1,25,0,4.0,Other field,Bachelor's,Female,Black,Foreign-born,60000.0,0.0
+45670,1,"FT, degree-related",780.204,Bachelor's,Stats/OR/Applied math,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,81800.0,1.0
+45757,1,"FT, degree-related",104.709,Master's,CS,2018,5,1,26,0,5.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,300000.0,1.0
+45796,0,Part-time,853.3733,Bachelor's,CS,2018,5,1,30,0,0.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,100000.0,1.0
+45817,1,"FT, degree-related",143.8896,Master's,CS,2018,5,1,27,0,5.0,Other field,Graduate,Male,Black,US-born,164000.0,1.0
+45923,1,"FT, degree-related",79.7642,Master's,CS,2018,5,1,27,0,6.0,Engineering,Bachelor's,Female,Asian,Foreign-born,174000.0,0.0
+45961,1,"FT, degree-related",260.4117,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,179000.0,1.0
+45976,1,"FT, degree-related",133.19,Master's,CS,2018,5,1,24,0,2.0,Engineering,Not applicable,Male,Asian,Foreign-born,200000.0,0.0
+46068,1,"FT, degree-related",48.5631,Master's,CS,2020,3,1,28,0,5.0,Engineering,Bachelor's,Male,Black,Foreign-born,105000.0,1.0
+46077,1,"FT, degree-related",205.5002,Master's,CS,2018,5,0,32,0,12.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,138000.0,0.0
+46096,0,"FT, not related",610.6717,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,65000.0,1.0
+46217,1,"FT, degree-related",32.6159,Master's,CS,2019,4,1,27,0,6.0,Engineering,Graduate,Male,Asian,Foreign-born,210000.0,0.0
+46346,1,"FT, degree-related",187.4722,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Asian,US-born,328000.0,0.0
+46361,1,"FT, degree-related",20.5387,Master's,CS,2019,4,0,28,0,6.0,Computer/math,Graduate,Male,White,Foreign-born,266000.0,0.0
+46397,1,"FT, degree-related",80.0735,Master's,CS,2019,4,1,23,0,2.0,Engineering,Bachelor's,Male,Asian,Foreign-born,147272.0,0.0
+46452,1,"FT, degree-related",97.906,Master's,CS,2022,1,1,36,0,18.0,Computer/math,Graduate,Female,White,US-born,99000.0,0.0
+46477,0,Part-time,64.1443,Master's,Stats/OR/Applied math,2019,4,1,27,0,6.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,30000.0,0.0
+46540,0,"FT, not related",2339.6119,Master's,CS,2019,4,1,40,0,2.0,Computer/math,Below bachelor's,Male,Other/multiple,Foreign-born,30000.0,0.0
+46587,1,"FT, degree-related",535.2615,Bachelor's,CS,2019,4,1,40,0,0.0,Computer/math,Bachelor's,Male,White,US-born,159000.0,1.0
+46658,0,Part-time,218.174,Bachelor's,Stats/OR/Applied math,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,40000.0,1.0
+46727,1,"FT, degree-related",40.1589,Master's,CS,2020,3,1,29,0,7.0,Other field,Below bachelor's,Female,White,Foreign-born,150000.0,0.0
+46730,1,"FT, degree-related",78.9265,Master's,Stats/OR/Applied math,2018,5,1,29,0,6.0,Other field,Graduate,Male,Asian,Foreign-born,205000.0,1.0
+46802,1,"FT, degree-related",19.1816,Master's,CS,2020,3,1,25,0,3.0,Computer/math,Graduate,Male,Asian,Foreign-born,56000.0,1.0
+46870,1,"FT, degree-related",207.5397,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,67000.0,0.0
+46915,0,Unemployed,174.9228,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Asian,US-born,,
+46930,1,"FT, degree-related",495.6336,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,80000.0,1.0
+46939,1,"FT, degree-related",729.641,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,102500.0,0.0
+46979,1,"FT, degree-related",160.0445,Master's,CS,2018,5,1,27,0,5.0,Other field,Graduate,Male,White,US-born,200000.0,1.0
+47061,1,"FT, degree-related",82.1106,Master's,CS,2021,2,1,32,0,8.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,72780.0,0.0
+47107,1,"FT, degree-related",22.0203,Master's,CS,2020,3,1,26,0,5.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,88088.0,0.0
+47108,1,"FT, degree-related",35.8726,Master's,CS,2018,5,1,24,0,3.0,Engineering,Bachelor's,Male,Asian,Foreign-born,125000.0,0.0
+47113,1,"FT, degree-related",71.3513,Master's,CS,2022,1,1,27,0,5.0,Other field,Graduate,Male,White,US-born,60000.0,0.0
+47626,1,"FT, degree-related",80.7029,Master's,CS,2018,5,0,25,0,2.0,Engineering,Bachelor's,Male,White,Foreign-born,33360.0,1.0
+47628,1,"FT, degree-related",41.6159,Master's,CS,2019,4,1,27,0,4.0,Other field,Below bachelor's,Male,White,US-born,90000.0,0.0
+47688,1,"FT, degree-related",560.55,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,White,US-born,81000.0,0.0
+47921,1,"FT, degree-related",52.8189,Bachelor's,CS,2018,5,1,25,0,0.0,Computer/math,Bachelor's,Male,White,US-born,96000.0,1.0
+47944,1,"FT, degree-related",444.9796,Master's,CS,2020,3,1,26,0,5.0,Other field,Graduate,Female,Asian,Foreign-born,167000.0,0.0
+47957,1,"FT, degree-related",145.6457,Master's,CS,2022,1,1,30,0,3.0,Computer/math,Graduate,Male,White,Foreign-born,62400.0,1.0
+47966,1,"FT, degree-related",214.0456,Master's,Stats/OR/Applied math,2022,1,1,28,0,6.0,Engineering,Below bachelor's,Male,Hispanic,Foreign-born,120000.0,0.0
+48037,1,"FT, degree-related",225.9353,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,120000.0,0.0
+48043,1,"FT, degree-related",115.67,Master's,CS,2019,4,1,26,0,4.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,120000.0,0.0
+48055,0,Unemployed,742.6328,Master's,CS,2019,4,1,22,0,1.0,Computer/math,Graduate,Female,Asian,Foreign-born,,
+48102,0,Unemployed,247.1754,Master's,CS,2022,1,1,25,0,4.0,Engineering,Graduate,Male,Asian,Foreign-born,,
+48104,1,"FT, degree-related",80.708,Master's,Stats/OR/Applied math,2020,3,1,24,0,2.0,Computer/math,Graduate,Female,White,US-born,78000.0,1.0
+48126,1,"FT, degree-related",43.6194,Master's,Stats/OR/Applied math,2020,3,1,25,0,5.0,Engineering,Graduate,Male,Asian,US-born,70000.0,0.0
+48451,1,"FT, degree-related",67.6088,Master's,CS,2018,5,1,25,0,2.0,Engineering,Graduate,Male,Asian,Foreign-born,100000.0,0.0
+48468,1,"FT, degree-related",204.8737,Bachelor's,CS,2018,5,0,23,0,0.0,Computer/math,Graduate,Male,Other/multiple,Foreign-born,175000.0,0.0
+48485,0,Part-time,173.7912,Master's,CS,2018,5,1,24,0,0.0,Engineering,Graduate,Male,Asian,Foreign-born,200000.0,0.0
+48684,0,"FT, not related",359.2316,Master's,Stats/OR/Applied math,2019,4,1,27,0,6.0,Other field,Graduate,Female,White,US-born,132368.0,1.0
+48752,0,Part-time,61.7961,Master's,Stats/OR/Applied math,2020,3,1,30,1,,No BA record,Graduate,Female,Asian,Foreign-born,23000.0,0.0
+48785,1,"FT, degree-related",190.8096,Master's,CS,2022,1,1,40,0,17.0,Engineering,Graduate,Male,White,US-born,155000.0,0.0
+48802,1,"FT, degree-related",874.3143,Master's,CS,2022,1,1,39,0,10.0,Other field,Bachelor's,Male,Black,Foreign-born,132368.0,1.0
+49113,1,"FT, degree-related",53.6061,Master's,CS,2019,4,1,28,0,10.0,Engineering,Graduate,Male,Asian,Foreign-born,170000.0,0.0
+49464,0,Part-time,2794.4192,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,White,US-born,8326.0,1.0
+49475,1,"FT, degree-related",385.9161,Bachelor's,CS,2019,4,1,26,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,52000.0,0.0
+49481,1,"FT, degree-related",75.442,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,96450.0,1.0
+49549,1,"FT, degree-related",1444.2496,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,120000.0,0.0
+49678,1,"FT, degree-related",53.3091,Master's,Stats/OR/Applied math,2018,5,1,22,0,1.0,Other field,Graduate,Male,Asian,Foreign-born,185000.0,1.0
+49854,1,"FT, degree-related",1264.0781,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,40000.0,1.0
+49871,1,"FT, degree-related",130.0455,Master's,CS,2020,3,1,28,0,6.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,125000.0,0.0
+49939,0,Part-time,90.0841,Master's,CS,2022,1,1,29,0,7.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,135000.0,0.0
+50010,0,Part-time,399.0802,Master's,CS,2018,5,1,22,0,1.0,Computer/math,Below bachelor's,Female,Black,US-born,14000.0,0.0
+50017,1,"FT, degree-related",305.0464,Master's,CS,2019,4,1,26,0,5.0,Engineering,Bachelor's,Male,White,US-born,131000.0,0.0
+50043,1,"FT, degree-related",1236.551,Master's,CS,2020,3,1,22,0,1.0,Computer/math,Below bachelor's,Male,White,US-born,102583.0,1.0
+50224,1,"FT, degree-related",85.2049,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,143000.0,0.0
+50331,0,Part-time,603.2607,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,190000.0,0.0
+50496,1,"FT, degree-related",268.2121,Master's,CS,2019,4,1,45,0,19.0,Computer/math,Below bachelor's,Male,White,Foreign-born,115000.0,1.0
+50513,1,"FT, degree-related",342.0883,Bachelor's,Stats/OR/Applied math,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,62000.0,0.0
+50842,1,"FT, degree-related",39.1879,Master's,Stats/OR/Applied math,2018,5,1,27,0,6.0,Other field,Bachelor's,Male,Asian,Foreign-born,189950.0,0.0
+50887,1,"FT, degree-related",125.975,Master's,CS,2018,5,1,25,0,4.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,171000.0,1.0
+50897,1,"FT, degree-related",341.9973,Master's,CS,2019,4,1,21,0,1.0,Computer/math,Graduate,Male,Asian,US-born,200000.0,0.0
+50950,1,"FT, degree-related",84.2059,Master's,CS,2022,1,1,25,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,90000.0,1.0
+51012,1,"FT, degree-related",149.3441,Master's,CS,2018,5,1,25,0,4.0,Other field,Bachelor's,Male,White,US-born,70500.0,0.0
+51034,0,Part-time,124.6255,Master's,CS,2019,4,1,23,0,2.0,Other field,Below bachelor's,Male,Asian,US-born,60000.0,0.0
+51065,1,"FT, degree-related",279.5349,Master's,CS,2019,4,1,28,0,6.0,Engineering,Graduate,Male,Asian,Foreign-born,151000.0,1.0
+51260,0,Part-time,156.3058,Master's,CS,2018,5,1,25,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,76000.0,1.0
+51329,1,"FT, degree-related",94.7305,Master's,CS,2020,3,1,33,0,12.0,Other field,Bachelor's,Female,White,US-born,150000.0,0.0
+51420,0,Part-time,1161.4693,Bachelor's,Stats/OR/Applied math,2019,4,1,24,0,0.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,21000.0,0.0
+51492,0,Unemployed,191.7373,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,White,US-born,,
+51502,1,"FT, degree-related",31.0507,Bachelor's,CS,2022,1,1,30,0,9.0,Engineering,Bachelor's,Male,Hispanic,Foreign-born,99000.0,0.0
+51515,1,"FT, degree-related",40.9675,Master's,CS,2022,1,1,28,0,7.0,Engineering,Graduate,Female,Asian,US-born,115000.0,0.0
+51589,1,"FT, degree-related",604.9155,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,White,US-born,181000.0,1.0
+51595,1,"FT, degree-related",302.4181,Master's,CS,2022,1,1,24,0,3.0,Computer/math,Graduate,Female,White,US-born,153000.0,1.0
+51625,1,"FT, degree-related",25.9307,Master's,CS,2020,3,1,26,0,4.0,Computer/math,Graduate,Male,Other/multiple,US-born,123000.0,1.0
+51648,0,"FT, not related",245.3839,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,49920.0,0.0
+51698,1,"FT, degree-related",415.8979,Master's,CS,2021,2,1,26,0,2.0,Computer/math,Graduate,Male,Asian,US-born,100000.0,1.0
+51852,1,"FT, degree-related",152.5225,Master's,Stats/OR/Applied math,2018,5,1,23,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,160000.0,0.0
+51934,1,"FT, degree-related",247.7469,Master's,CS,2022,1,1,30,0,9.0,Computer/math,Graduate,Male,White,US-born,172000.0,1.0
+51955,1,"FT, degree-related",481.7747,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,50000.0,1.0
+51998,1,"FT, degree-related",138.4283,Master's,Stats/OR/Applied math,2021,2,1,33,0,12.0,Other field,Bachelor's,Female,White,US-born,66000.0,0.0
+52043,1,"FT, degree-related",2391.4148,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,120000.0,1.0
+52144,0,Unemployed,27.35,Master's,Stats/OR/Applied math,2018,5,1,22,0,1.0,Engineering,Below bachelor's,Female,Asian,US-born,,
+52243,1,"FT, degree-related",1230.2415,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,175000.0,1.0
+52246,1,"FT, degree-related",243.4624,Master's,CS,2019,4,1,23,0,2.0,Computer/math,Graduate,Male,White,US-born,120000.0,1.0
+52397,1,"FT, degree-related",326.4007,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,72000.0,0.0
+52419,1,"FT, degree-related",278.4316,Master's,CS,2019,4,1,25,0,2.0,Computer/math,Below bachelor's,Male,Black,US-born,57000.0,0.0
+52420,1,"FT, degree-related",333.0123,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Female,Black,US-born,115000.0,1.0
+52474,1,"FT, degree-related",379.2161,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,75000.0,0.0
+52554,1,"FT, degree-related",101.5259,Master's,Stats/OR/Applied math,2018,5,1,24,0,2.0,Computer/math,Graduate,Male,White,US-born,95000.0,0.0
+52557,1,"FT, degree-related",119.6606,Master's,CS,2022,1,1,30,0,8.0,Other field,Below bachelor's,Male,Black,US-born,64360.0,1.0
+52582,1,"FT, degree-related",520.8396,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,190000.0,0.0
+52591,0,Part-time,330.444,Master's,CS,2022,1,1,31,0,6.0,Other field,Bachelor's,Male,Hispanic,Foreign-born,35420.0,1.0
+52602,0,"FT, not related",799.5658,Bachelor's,CS,2019,4,1,26,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,72000.0,0.0
+52651,1,"FT, degree-related",154.7247,Master's,CS,2018,5,1,25,0,3.0,Other field,Graduate,Female,Black,Foreign-born,78000.0,1.0
+52831,1,"FT, degree-related",189.0134,Bachelor's,CS,2018,5,1,24,0,0.0,Computer/math,Graduate,Male,Black,US-born,120000.0,1.0
+52880,1,"FT, degree-related",377.1749,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,180000.0,1.0
+52906,1,"FT, degree-related",177.7154,Master's,CS,2022,1,1,27,0,6.0,Computer/math,Bachelor's,Female,Asian,US-born,200000.0,0.0
+52917,1,"FT, degree-related",359.3506,Master's,CS,2018,5,1,26,0,6.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,200000.0,1.0
+52918,1,"FT, degree-related",191.7053,Master's,CS,2018,5,1,24,0,0.0,Other field,Graduate,Female,Asian,US-born,90000.0,1.0
+52940,1,"FT, degree-related",79.4362,Master's,CS,2018,5,1,25,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,159000.0,0.0
+52976,1,"FT, degree-related",180.6179,Bachelor's,CS,2019,4,1,24,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,90000.0,1.0
+53081,1,"FT, degree-related",19.3763,Master's,CS,2018,5,1,32,0,10.0,Engineering,Bachelor's,Female,White,Foreign-born,74000.0,1.0
+53116,1,"FT, degree-related",34.7564,Master's,Stats/OR/Applied math,2019,4,1,32,0,7.0,Other field,Below bachelor's,Male,White,US-born,146000.0,0.0
+53204,1,"FT, degree-related",88.5318,Master's,Stats/OR/Applied math,2019,4,1,23,0,3.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,175000.0,1.0
+53287,1,"FT, degree-related",1202.2491,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,200000.0,1.0
+53371,1,"FT, degree-related",51.9763,Master's,CS,2022,1,1,30,0,9.0,Engineering,Bachelor's,Male,White,US-born,175000.0,1.0
+53473,1,"FT, degree-related",563.0042,Master's,CS,2018,5,1,23,0,1.0,Engineering,Bachelor's,Male,Asian,Foreign-born,98000.0,1.0
+53476,1,"FT, degree-related",547.1764,Master's,Stats/OR/Applied math,2022,1,1,34,1,,No BA record,Below bachelor's,Male,White,Foreign-born,42000.0,1.0
+53803,1,"FT, degree-related",259.4211,Bachelor's,CS,2018,5,1,33,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,230000.0,1.0
+53835,1,"FT, degree-related",55.4562,Master's,Stats/OR/Applied math,2018,5,1,28,0,8.0,Other field,Graduate,Male,White,US-born,370000.0,0.0
+53864,1,"FT, degree-related",118.3952,Master's,CS,2021,2,1,30,0,9.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,120000.0,1.0
+54134,0,"FT, not related",235.0879,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,30000.0,0.0
+54141,1,"FT, degree-related",1895.4598,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,102050.0,0.0
+54218,1,"FT, degree-related",2078.8288,Master's,CS,2022,1,1,39,0,17.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,147870.0,0.0
+54356,1,"FT, degree-related",475.5398,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,99000.0,1.0
+54439,1,"FT, degree-related",70.583,Master's,CS,2020,3,1,29,0,8.0,Engineering,Bachelor's,Female,Asian,Foreign-born,157000.0,0.0
+54465,1,"FT, degree-related",326.7776,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,122000.0,0.0
+54472,1,"FT, degree-related",363.0592,Master's,CS,2022,1,1,24,0,3.0,Engineering,Graduate,Male,Asian,US-born,137500.0,1.0
+54517,1,"FT, degree-related",213.5005,Master's,CS,2019,4,1,23,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,78600.0,1.0
+54529,1,"FT, degree-related",609.1044,Bachelor's,CS,2019,4,1,25,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,76000.0,0.0
+54581,1,"FT, degree-related",213.8905,Bachelor's,CS,2018,5,1,26,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,100000.0,0.0
+54597,1,"FT, degree-related",84.311,Master's,CS,2020,3,1,24,0,3.0,Engineering,Graduate,Male,White,Foreign-born,138000.0,0.0
+54662,0,"FT, not related",499.451,Master's,CS,2020,3,1,28,0,4.0,Other field,Below bachelor's,Male,Hispanic,US-born,45000.0,0.0
+54704,0,"FT, not related",334.1844,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Black,US-born,86700.0,1.0
+54769,1,"FT, degree-related",230.4697,Master's,Stats/OR/Applied math,2019,4,1,23,0,2.0,Computer/math,Graduate,Male,White,US-born,91500.0,0.0
+54788,1,"FT, degree-related",88.9102,Master's,CS,2020,3,1,27,0,7.0,Engineering,Bachelor's,Female,Asian,Foreign-born,120000.0,0.0
+54831,1,"FT, degree-related",490.8823,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,110000.0,0.0
+54875,1,"FT, degree-related",982.7987,Master's,CS,2022,1,1,28,0,3.0,Other field,Below bachelor's,Male,White,US-born,150000.0,0.0
+54956,1,"FT, degree-related",101.2503,Master's,CS,2018,5,1,28,0,7.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,137900.0,0.0
+55156,1,"FT, degree-related",1014.9709,Master's,CS,2019,4,1,27,0,3.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,65000.0,0.0
+55196,1,"FT, degree-related",133.4217,Master's,CS,2018,5,1,30,0,6.0,Engineering,Below bachelor's,Male,White,US-born,138000.0,0.0
+55344,1,"FT, degree-related",35.2894,Master's,CS,2022,1,1,31,1,,No BA record,Graduate,Male,Asian,Foreign-born,157000.0,1.0
+55360,1,"FT, degree-related",207.6488,Master's,CS,2018,5,1,30,0,9.0,Other field,Graduate,Male,White,US-born,197000.0,0.0
+55480,1,"FT, degree-related",159.8968,Master's,CS,2019,4,1,24,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,175000.0,1.0
+55484,0,Part-time,73.5415,Master's,Stats/OR/Applied math,2018,5,1,24,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,18333.0,1.0
+55495,1,"FT, degree-related",242.6564,Master's,Stats/OR/Applied math,2019,4,1,29,0,6.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,150000.0,0.0
+55514,1,"FT, degree-related",452.7341,Master's,CS,2020,3,1,22,0,1.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,50000.0,1.0
+55517,1,"FT, degree-related",162.1282,Master's,CS,2020,3,1,24,0,2.0,Other field,Graduate,Male,Asian,Foreign-born,95000.0,0.0
+55547,0,Unemployed,582.7812,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Graduate,Female,White,US-born,,
+55703,1,"FT, degree-related",36.9477,Master's,Stats/OR/Applied math,2019,4,1,26,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,84000.0,1.0
+55781,1,"FT, degree-related",237.5159,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,140000.0,0.0
+55924,0,Unemployed,603.5691,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,,
+55966,1,"FT, degree-related",146.7774,Master's,CS,2018,5,1,23,0,2.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,185000.0,0.0
+56041,1,"FT, degree-related",2721.0033,Bachelor's,CS,2019,4,1,35,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,93000.0,0.0
+56061,1,"FT, degree-related",1772.9005,Master's,Stats/OR/Applied math,2022,1,1,38,0,16.0,Other field,Bachelor's,Male,Black,Foreign-born,170000.0,1.0
+56123,1,"FT, degree-related",635.4318,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,79000.0,0.0
+56301,1,"FT, degree-related",134.6006,Master's,CS,2018,5,1,24,0,3.0,Computer/math,Bachelor's,Female,Black,US-born,80000.0,0.0
+56310,1,"FT, degree-related",220.7196,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,96843.0,1.0
+56512,1,"FT, degree-related",700.525,Master's,CS,2022,1,1,25,0,4.0,Computer/math,Graduate,Male,White,US-born,101000.0,0.0
+56570,1,"FT, degree-related",3954.8296,Bachelor's,CS,2019,4,1,29,0,0.0,Computer/math,Bachelor's,Female,White,US-born,185000.0,0.0
+56641,1,"FT, degree-related",90.3215,Master's,CS,2021,2,1,25,0,4.0,Computer/math,Graduate,Male,White,US-born,95000.0,0.0
+56650,1,"FT, degree-related",3478.8188,Master's,CS,2020,3,1,26,0,5.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,146000.0,0.0
+56882,1,"FT, degree-related",1922.7845,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,128000.0,1.0
+56931,1,"FT, degree-related",528.3597,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,100000.0,1.0
+57011,0,"FT, not related",102.6744,Bachelor's,CS,2018,5,1,27,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,125000.0,1.0
+57038,1,"FT, degree-related",239.476,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,US-born,107358.0,0.0
+57056,1,"FT, degree-related",1223.3809,Master's,CS,2018,5,1,27,0,6.0,Other field,Graduate,Female,White,Foreign-born,209000.0,0.0
+57072,1,"FT, degree-related",651.2837,Bachelor's,CS,2018,5,1,25,0,3.0,Other field,Bachelor's,Male,Hispanic,Foreign-born,133900.0,1.0
+57075,0,Unemployed,103.1372,Bachelor's,CS,2018,5,1,25,0,0.0,Computer/math,Graduate,Male,Black,US-born,,
+57137,0,Part-time,676.1608,Master's,CS,2020,3,1,23,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,33800.0,1.0
+57158,1,"FT, degree-related",92.3227,Master's,Stats/OR/Applied math,2018,5,1,24,0,2.0,Computer/math,Graduate,Male,White,US-born,66000.0,0.0
+57297,1,"FT, degree-related",971.8271,Bachelor's,CS,2019,4,1,28,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,89000.0,0.0
+57325,1,"FT, degree-related",226.6,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,92000.0,0.0
+57367,1,"FT, degree-related",125.5036,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,95000.0,1.0
+57420,0,Part-time,382.2422,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,US-born,95000.0,1.0
+57459,1,"FT, degree-related",2142.8138,Bachelor's,CS,2018,5,1,24,0,0.0,Computer/math,Graduate,Male,Black,Foreign-born,133100.0,0.0
+57488,0,Unemployed,59.2483,Bachelor's,CS,2022,1,1,27,0,5.0,Other field,Bachelor's,Female,Asian,Foreign-born,,
+57830,1,"FT, degree-related",146.2944,Master's,CS,2022,1,1,27,0,6.0,Computer/math,Graduate,Female,Asian,US-born,181500.0,0.0
+57871,1,"FT, degree-related",99.7523,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,70000.0,1.0
+57953,1,"FT, degree-related",2461.2411,Master's,CS,2019,4,1,23,0,0.0,Computer/math,Graduate,Female,White,US-born,93724.0,0.0
+57987,1,"FT, degree-related",2895.1986,Bachelor's,CS,2019,4,1,40,0,0.0,Computer/math,Not applicable,Male,White,US-born,99000.0,1.0
+58017,1,"FT, degree-related",64.5412,Master's,CS,2021,2,1,29,0,7.0,Engineering,Below bachelor's,Male,Hispanic,Foreign-born,190000.0,1.0
+58149,1,"FT, degree-related",143.9196,Master's,Stats/OR/Applied math,2018,5,1,27,0,5.0,Other field,Below bachelor's,Male,Asian,Foreign-born,62000.0,0.0
+58313,1,"FT, degree-related",72.1602,Master's,CS,2018,5,1,25,0,4.0,Engineering,Bachelor's,Male,Asian,Foreign-born,172000.0,0.0
+58341,0,Unemployed,77.641,Master's,CS,2022,1,1,27,0,7.0,Other field,Graduate,Male,Other/multiple,US-born,,
+58355,1,"FT, degree-related",122.1747,Master's,CS,2019,4,1,26,0,4.0,Other field,Graduate,Male,Asian,Foreign-born,98000.0,0.0
+58360,1,"FT, degree-related",239.8207,Master's,CS,2018,5,1,23,0,2.0,Computer/math,Below bachelor's,Male,White,Foreign-born,221000.0,1.0
+58364,1,"FT, degree-related",114.0152,Master's,CS,2019,4,1,28,0,7.0,Engineering,Below bachelor's,Male,White,US-born,400000.0,0.0
+58583,1,"FT, degree-related",806.7432,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,77000.0,1.0
+58628,1,"FT, degree-related",1202.5171,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,48000.0,0.0
+58724,1,"FT, degree-related",242.0495,Bachelor's,Stats/OR/Applied math,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,72000.0,1.0
+58913,0,"FT, not related",213.7495,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,14500.0,1.0
+58975,1,"FT, degree-related",105.8816,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,190000.0,0.0
+58982,1,"FT, degree-related",155.3634,Master's,CS,2018,5,1,24,0,3.0,Computer/math,Graduate,Male,White,US-born,120000.0,0.0
+59006,1,"FT, degree-related",223.4046,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,976934.0,0.0
+59040,1,"FT, degree-related",888.4156,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,108000.0,1.0
+59184,1,"FT, degree-related",90.4396,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,65000.0,0.0
+59255,1,"FT, degree-related",71.4941,Master's,Stats/OR/Applied math,2020,3,1,31,0,11.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,220000.0,1.0
+59289,1,"FT, degree-related",40.7306,Master's,CS,2018,5,1,25,0,4.0,Engineering,Bachelor's,Male,Asian,Foreign-born,10200.0,0.0
+59401,1,"FT, degree-related",677.1637,Master's,CS,2019,4,1,28,0,5.0,Computer/math,Bachelor's,Male,Hispanic,US-born,100000.0,1.0
+59405,1,"FT, degree-related",595.3423,Master's,CS,2018,5,1,24,1,,No BA record,Graduate,Male,Asian,Foreign-born,95000.0,1.0
+59413,1,"FT, degree-related",977.7536,Bachelor's,CS,2019,4,1,24,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,68000.0,0.0
+59428,1,"FT, degree-related",1140.161,Master's,CS,2020,3,1,49,0,27.0,Other field,Graduate,Male,White,Foreign-born,135000.0,0.0
+59639,1,"FT, degree-related",83.4687,Bachelor's,Stats/OR/Applied math,2018,5,1,21,0,0.0,Computer/math,Graduate,Female,White,US-born,125000.0,0.0
+59869,1,"FT, degree-related",668.8077,Bachelor's,CS,2018,5,1,25,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,61000.0,1.0
+59913,1,"FT, degree-related",1933.2858,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Graduate,Male,White,US-born,89000.0,1.0
+59926,1,"FT, degree-related",1401.3997,Master's,CS,2019,4,1,28,0,6.0,Other field,Graduate,Male,White,US-born,140000.0,0.0
+60090,1,"FT, degree-related",441.7725,Master's,CS,2022,1,1,27,0,5.0,Engineering,Graduate,Male,White,US-born,87000.0,0.0
+60097,1,"FT, degree-related",1686.7193,Master's,CS,2020,3,1,24,0,3.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,65000.0,0.0
+60106,1,"FT, degree-related",2102.9024,Bachelor's,CS,2018,5,1,31,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,59000.0,0.0
+60301,1,"FT, degree-related",75.0163,Master's,Stats/OR/Applied math,2019,4,1,27,0,3.0,Computer/math,Bachelor's,Male,White,US-born,143971.0,1.0
+60386,0,Part-time,512.9865,Master's,Stats/OR/Applied math,2021,2,1,26,0,4.0,Computer/math,Graduate,Male,White,US-born,74000.0,0.0
+60555,1,"FT, degree-related",258.3921,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,40000.0,0.0
+60600,1,"FT, degree-related",93.2046,Master's,CS,2020,3,1,26,0,5.0,Engineering,Bachelor's,Female,Asian,Foreign-born,147000.0,1.0
+60801,1,"FT, degree-related",120.9451,Master's,CS,2020,3,1,33,0,4.0,Computer/math,Bachelor's,Female,Asian,US-born,205000.0,1.0
+60803,1,"FT, degree-related",200.0552,Master's,CS,2020,3,1,25,0,4.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,150000.0,0.0
+60952,1,"FT, degree-related",79.4321,Master's,CS,2020,3,1,23,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,190000.0,0.0
+61009,1,"FT, degree-related",194.5113,Master's,CS,2022,1,1,35,0,5.0,Other field,Bachelor's,Male,White,US-born,115000.0,1.0
+61032,1,"FT, degree-related",1090.8866,Master's,CS,2018,5,1,43,0,22.0,Engineering,Bachelor's,Male,Asian,Foreign-born,172000.0,0.0
+61073,1,"FT, degree-related",163.1627,Master's,CS,2021,2,1,31,0,10.0,Other field,Bachelor's,Male,Black,Foreign-born,117000.0,1.0
+61176,1,"FT, degree-related",2597.8179,Bachelor's,CS,2019,4,1,51,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,95000.0,0.0
+61224,1,"FT, degree-related",100.0144,Master's,CS,2020,3,1,27,0,6.0,Other field,Bachelor's,Male,White,US-born,120000.0,1.0
+61301,1,"FT, degree-related",163.2238,Bachelor's,Stats/OR/Applied math,2019,4,1,22,0,0.0,Computer/math,Graduate,Female,White,US-born,95000.0,0.0
+61343,1,"FT, degree-related",220.6709,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,110775.0,1.0
+61357,1,"FT, degree-related",717.9617,Master's,CS,2018,5,1,25,0,2.0,Engineering,Graduate,Male,Asian,Foreign-born,145000.0,0.0
+61464,1,"FT, degree-related",3698.3052,Master's,CS,2021,2,1,34,0,2.0,Other field,Below bachelor's,Male,Asian,Foreign-born,80000.0,0.0
+61546,1,"FT, degree-related",205.6424,Master's,CS,2018,5,1,22,0,1.0,Other field,Bachelor's,Male,White,US-born,165000.0,0.0
+61564,1,"FT, degree-related",365.0809,Master's,CS,2021,2,1,40,0,15.0,Computer/math,Graduate,Male,Black,Foreign-born,142000.0,0.0
+61571,1,"FT, degree-related",239.2141,Master's,CS,2020,3,1,27,0,5.0,Engineering,Graduate,Male,White,US-born,120000.0,0.0
+61602,1,"FT, degree-related",3610.1179,Bachelor's,Stats/OR/Applied math,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90000.0,1.0
+61810,1,"FT, degree-related",151.5619,Bachelor's,Stats/OR/Applied math,2018,5,1,21,0,0.0,Computer/math,Bachelor's,Female,White,US-born,70000.0,0.0
+61929,1,"FT, degree-related",2138.2856,Bachelor's,CS,2019,4,1,24,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,59000.0,0.0
+62159,1,"FT, degree-related",88.4754,Master's,Stats/OR/Applied math,2018,5,0,25,0,4.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,150000.0,0.0
+62163,1,"FT, degree-related",113.9752,Master's,CS,2018,5,1,31,0,10.0,Other field,Graduate,Male,White,US-born,72864.0,1.0
+62190,1,"FT, degree-related",703.7532,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,White,US-born,65000.0,0.0
+62298,1,"FT, degree-related",8554.6144,Bachelor's,Stats/OR/Applied math,2019,4,1,28,0,0.0,Computer/math,Bachelor's,Male,White,US-born,65000.0,0.0
+62302,1,"FT, degree-related",34.0192,Master's,CS,2019,4,1,34,0,10.0,Computer/math,Bachelor's,Female,White,Foreign-born,69000.0,0.0
+62390,1,"FT, degree-related",97.4762,Master's,CS,2019,4,1,38,0,4.0,Computer/math,Bachelor's,Male,White,US-born,140000.0,0.0
+62668,1,"FT, degree-related",20.7671,Master's,CS,2019,4,1,23,0,2.0,Other field,Bachelor's,Male,Asian,US-born,137000.0,0.0
+62771,1,"FT, degree-related",736.0259,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,147000.0,0.0
+62785,1,"FT, degree-related",261.4175,Bachelor's,CS,2018,5,0,26,0,5.0,Other field,Bachelor's,Male,White,Foreign-born,156000.0,0.0
+62805,1,"FT, degree-related",179.8374,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Bachelor's,Female,Other/multiple,US-born,98000.0,0.0
+63090,1,"FT, degree-related",39.5952,Master's,CS,2022,1,1,29,0,8.0,Engineering,Bachelor's,Male,Asian,Foreign-born,140000.0,0.0
+63232,1,"FT, degree-related",162.6981,Master's,CS,2019,4,1,26,0,5.0,Other field,Graduate,Male,White,US-born,200000.0,1.0
+63276,1,"FT, degree-related",58.0534,Master's,CS,2021,2,1,25,0,4.0,Engineering,Bachelor's,Male,Asian,US-born,155000.0,1.0
+63292,0,Unemployed,80.3809,Bachelor's,CS,2018,5,0,21,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,,
+63326,1,"FT, degree-related",158.3875,Master's,Stats/OR/Applied math,2021,2,1,26,0,4.0,Other field,Graduate,Female,White,Foreign-born,34000.0,0.0
+63387,1,"FT, degree-related",760.2359,Master's,CS,2022,1,1,26,0,3.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,85000.0,1.0
+63414,1,"FT, degree-related",258.4661,Bachelor's,Stats/OR/Applied math,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90500.0,0.0
+63451,1,"FT, degree-related",60.7928,Master's,CS,2021,2,1,29,0,7.0,Other field,Graduate,Male,White,US-born,146000.0,1.0
+63672,0,Part-time,366.9719,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,Other/multiple,US-born,12000.0,1.0
+63754,1,"FT, degree-related",98.7324,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,120000.0,1.0
+63804,1,"FT, degree-related",845.4263,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,75000.0,1.0
+63817,1,"FT, degree-related",233.4323,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,120000.0,0.0
+64136,1,"FT, degree-related",326.584,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,100000.0,0.0
+64163,1,"FT, degree-related",122.836,Master's,CS,2019,4,1,37,0,2.0,Computer/math,Graduate,Male,White,US-born,119000.0,0.0
+64182,1,"FT, degree-related",289.6976,Master's,CS,2021,2,1,23,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,108150.0,1.0
+64183,0,Part-time,612.1214,Bachelor's,Stats/OR/Applied math,2018,5,1,22,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,0.0,0.0
+64234,1,"FT, degree-related",2404.8424,Bachelor's,Stats/OR/Applied math,2018,5,1,22,0,0.0,Computer/math,Graduate,Female,White,US-born,70000.0,1.0
+64257,1,"FT, degree-related",396.2202,Bachelor's,CS,2018,5,1,25,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,117000.0,1.0
+64276,1,"FT, degree-related",853.9982,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,71000.0,1.0
+64429,1,"FT, degree-related",193.7777,Master's,CS,2018,5,1,22,0,1.0,Computer/math,Graduate,Female,White,US-born,187000.0,0.0
+64454,0,Part-time,235.6038,Bachelor's,Stats/OR/Applied math,2019,4,1,22,0,0.0,Computer/math,Bachelor's,Female,White,US-born,17000.0,0.0
+64621,1,"FT, degree-related",149.2549,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,93000.0,1.0
+64683,1,"FT, degree-related",236.0397,Master's,CS,2021,2,1,28,0,7.0,Computer/math,Graduate,Male,White,US-born,140000.0,1.0
+64714,1,"FT, degree-related",111.1945,Master's,CS,2020,3,1,23,0,2.0,Computer/math,Graduate,Male,Asian,Foreign-born,175000.0,0.0
+64758,1,"FT, degree-related",19.0579,Master's,Stats/OR/Applied math,2022,1,1,29,0,7.0,Computer/math,Graduate,Male,White,US-born,112320.0,1.0
+64969,1,"FT, degree-related",957.1142,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,105000.0,0.0
+65075,1,"FT, degree-related",129.5206,Master's,CS,2020,3,1,25,0,2.0,Other field,Below bachelor's,Male,Asian,US-born,125000.0,0.0
+65100,0,Unemployed,374.7955,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Black,US-born,,
+65115,0,Part-time,442.6022,Master's,CS,2019,4,0,26,0,3.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,38000.0,1.0
+65157,1,"FT, degree-related",134.8692,Master's,CS,2018,5,1,27,0,6.0,Computer/math,Graduate,Male,Asian,Foreign-born,190000.0,0.0
+65188,1,"FT, degree-related",115.6843,Master's,CS,2019,4,1,23,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,140000.0,0.0
+65192,1,"FT, degree-related",321.7737,Master's,CS,2018,5,1,23,0,2.0,Other field,Graduate,Male,Asian,Foreign-born,160000.0,1.0
+65252,1,"FT, degree-related",516.4357,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,190000.0,1.0
+65373,1,"FT, degree-related",110.21,Master's,Stats/OR/Applied math,2019,4,1,26,0,5.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,93400.0,0.0
+65457,0,"FT, not related",650.6672,Bachelor's,CS,2019,4,1,25,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,60000.0,0.0
+65472,1,"FT, degree-related",635.1735,Master's,CS,2022,1,1,35,0,13.0,Other field,Below bachelor's,Male,Asian,Foreign-born,140000.0,1.0
+65653,1,"FT, degree-related",104.4668,Master's,CS,2019,4,1,31,0,8.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,175000.0,0.0
+65667,1,"FT, degree-related",182.9863,Bachelor's,CS,2019,4,1,27,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,165000.0,0.0
+65799,1,"FT, degree-related",210.6701,Master's,Stats/OR/Applied math,2019,4,1,47,0,25.0,Other field,Below bachelor's,Male,White,US-born,220000.0,0.0
+65818,1,"FT, degree-related",97.4084,Master's,Stats/OR/Applied math,2018,5,1,21,0,1.0,Computer/math,Below bachelor's,Female,White,Foreign-born,103000.0,1.0
+65895,1,"FT, degree-related",84.4483,Master's,CS,2018,5,1,25,0,3.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,102000.0,1.0
+66012,0,Part-time,460.1336,Bachelor's,CS,2018,5,1,23,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,87000.0,0.0
+66065,1,"FT, degree-related",278.3297,Master's,CS,2019,4,1,24,0,2.0,Computer/math,Bachelor's,Female,White,US-born,100000.0,1.0
+66129,1,"FT, degree-related",434.6667,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,50000.0,0.0
+66212,1,"FT, degree-related",211.1143,Master's,CS,2021,2,1,26,0,4.0,Other field,Graduate,Female,Black,Foreign-born,68000.0,0.0
+66276,1,"FT, degree-related",154.606,Master's,CS,2020,3,1,32,0,2.0,Computer/math,Below bachelor's,Female,White,US-born,165000.0,0.0
+66284,1,"FT, degree-related",159.8932,Master's,CS,2022,1,1,29,0,8.0,Computer/math,Graduate,Male,Asian,US-born,240000.0,1.0
+66433,1,"FT, degree-related",522.8537,Bachelor's,CS,2019,4,1,28,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,85000.0,0.0
+66447,1,"FT, degree-related",83.8259,Master's,CS,2018,5,1,26,0,5.0,Other field,Graduate,Male,Asian,Foreign-born,175000.0,0.0
+66514,1,"FT, degree-related",214.2455,Master's,CS,2018,5,1,31,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,140000.0,0.0
+66786,0,"FT, not related",274.5001,Master's,CS,2019,4,1,41,0,9.0,Other field,Below bachelor's,Female,Black,US-born,63000.0,1.0
+66798,1,"FT, degree-related",284.7543,Master's,CS,2019,4,1,22,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,105000.0,0.0
+66852,1,"FT, degree-related",518.8522,Master's,CS,2021,2,1,23,0,2.0,Engineering,Bachelor's,Male,Asian,Foreign-born,67000.0,1.0
+66942,1,"FT, degree-related",63.4607,Master's,CS,2022,1,1,27,0,7.0,Computer/math,Below bachelor's,Female,White,US-born,124380.0,1.0
+66944,1,"FT, degree-related",32.7835,Master's,CS,2020,3,1,29,0,6.0,Other field,Graduate,Female,Asian,Foreign-born,138000.0,1.0
+67214,1,"FT, degree-related",795.3301,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,98000.0,0.0
+67254,1,"FT, degree-related",144.162,Master's,CS,2018,5,1,30,0,8.0,Other field,Graduate,Male,White,US-born,279000.0,0.0
+67275,0,Part-time,788.27,Bachelor's,CS,2018,5,0,21,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,25000.0,0.0
+67343,1,"FT, degree-related",137.1683,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,200000.0,0.0
+67399,1,"FT, degree-related",316.6033,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,129000.0,1.0
+67488,1,"FT, degree-related",315.0654,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,71400.0,1.0
+67502,1,"FT, degree-related",87.794,Master's,CS,2018,5,1,27,0,7.0,Other field,Below bachelor's,Female,Asian,Foreign-born,143000.0,0.0
+67590,1,"FT, degree-related",134.741,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Graduate,Male,Asian,US-born,67000.0,0.0
+67602,1,"FT, degree-related",58.0627,Master's,Stats/OR/Applied math,2018,5,1,24,0,2.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,70000.0,0.0
+67743,1,"FT, degree-related",30.214,Master's,CS,2022,1,1,59,0,35.0,Computer/math,Below bachelor's,Male,White,US-born,93000.0,1.0
+67868,1,"FT, degree-related",99.2661,Master's,CS,2021,2,1,29,0,7.0,Engineering,Bachelor's,Male,Hispanic,Foreign-born,90000.0,1.0
+67985,1,"FT, degree-related",69.8255,Master's,CS,2018,5,1,24,0,3.0,Engineering,Bachelor's,Male,Asian,Foreign-born,125000.0,0.0
+67986,1,"FT, degree-related",358.2815,Master's,CS,2019,4,1,26,0,4.0,Engineering,Bachelor's,Male,Asian,Foreign-born,170000.0,1.0
+68103,1,"FT, degree-related",72.0576,Master's,CS,2018,5,0,24,0,3.0,Computer/math,Bachelor's,Female,Black,Foreign-born,70000.0,1.0
+68123,1,"FT, degree-related",80.9282,Master's,Stats/OR/Applied math,2019,4,1,27,0,3.0,Computer/math,Bachelor's,Male,Black,US-born,169000.0,1.0
+68241,1,"FT, degree-related",51.7214,Master's,Stats/OR/Applied math,2020,3,1,27,0,5.0,Other field,Graduate,Female,White,US-born,200000.0,1.0
+68244,1,"FT, degree-related",400.3709,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Graduate,Female,Asian,US-born,115000.0,0.0
+68279,1,"FT, degree-related",137.2799,Master's,Stats/OR/Applied math,2018,5,1,30,0,8.0,Engineering,Bachelor's,Male,White,US-born,138000.0,0.0
+68505,0,Unemployed,133.2439,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,,
+68528,1,"FT, degree-related",527.647,Bachelor's,CS,2019,4,0,21,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,160000.0,0.0
+68569,1,"FT, degree-related",99.7155,Master's,CS,2018,5,1,28,0,6.0,Other field,Graduate,Male,White,US-born,88000.0,0.0
+68657,1,"FT, degree-related",5049.4548,Bachelor's,CS,2019,4,1,29,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,180000.0,1.0
+68663,1,"FT, degree-related",54.4255,Master's,Stats/OR/Applied math,2019,4,1,23,0,2.0,Other field,Graduate,Male,Asian,Foreign-born,54000.0,0.0
+68736,1,"FT, degree-related",496.1856,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,115000.0,0.0
+68956,1,"FT, degree-related",1048.7362,Master's,CS,2021,2,1,25,0,4.0,Other field,Bachelor's,Female,White,US-born,115000.0,0.0
+69087,1,"FT, degree-related",355.5206,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,265000.0,0.0
+69183,0,Unemployed,304.4636,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,,
+69342,1,"FT, degree-related",613.7721,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,827838.0,1.0
+69369,0,Unemployed,761.111,Master's,CS,2021,2,1,38,1,,No BA record,Graduate,Female,Asian,Foreign-born,,
+69426,1,"FT, degree-related",1187.5015,Master's,CS,2020,3,1,26,0,7.0,Engineering,Bachelor's,Male,Asian,Foreign-born,143300.0,0.0
+69432,1,"FT, degree-related",450.3918,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,155000.0,1.0
+69433,1,"FT, degree-related",505.9465,Master's,Stats/OR/Applied math,2019,4,1,21,1,,No BA record,Graduate,Female,Asian,Foreign-born,11000.0,0.0
+69536,0,Part-time,552.281,Master's,CS,2022,1,1,23,0,4.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,0.0,1.0
+69571,1,"FT, degree-related",1786.5805,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,94000.0,0.0
+69616,1,"FT, degree-related",94.6411,Master's,CS,2019,4,1,20,0,2.0,Computer/math,Graduate,Male,Asian,Foreign-born,125000.0,0.0
+69633,1,"FT, degree-related",491.0255,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,89000.0,1.0
+69644,1,"FT, degree-related",3444.13,Master's,CS,2021,2,1,37,1,,No BA record,Graduate,Male,White,US-born,250000.0,0.0
+69684,1,"FT, degree-related",1422.0648,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,42000.0,1.0
+69709,1,"FT, degree-related",1646.411,Bachelor's,CS,2021,2,1,54,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,172000.0,1.0
+69726,1,"FT, degree-related",42.9653,Bachelor's,CS,2019,4,0,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,78000.0,0.0
+69729,1,"FT, degree-related",438.7999,Master's,Stats/OR/Applied math,2022,1,1,22,0,2.0,Other field,Graduate,Female,Hispanic,US-born,38000.0,0.0
+69731,1,"FT, degree-related",26.3204,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,94000.0,1.0
+69757,1,"FT, degree-related",55.0659,Bachelor's,Stats/OR/Applied math,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,115000.0,0.0
+69782,1,"FT, degree-related",1446.4738,Master's,CS,2021,2,1,22,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,65000.0,0.0
+69783,1,"FT, degree-related",1446.4738,Master's,CS,2021,2,1,22,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,63000.0,0.0
+69836,1,"FT, degree-related",164.2335,Master's,Stats/OR/Applied math,2020,3,1,21,0,2.0,Computer/math,Graduate,Female,Asian,Foreign-born,200000.0,1.0
+69858,1,"FT, degree-related",120.6646,Master's,CS,2021,2,1,23,0,2.0,Computer/math,Below bachelor's,Male,White,US-born,104000.0,1.0
+69887,1,"FT, degree-related",331.3704,Master's,CS,2021,2,1,22,1,,No BA record,Graduate,Male,Asian,Foreign-born,105000.0,1.0
+69920,0,Unemployed,233.323,Master's,Stats/OR/Applied math,2020,3,1,21,0,1.0,Other field,Graduate,Male,Hispanic,US-born,,
+69930,1,"FT, degree-related",89.3226,Master's,CS,2018,5,1,22,0,2.0,Computer/math,Bachelor's,Male,White,US-born,37190.0,1.0
+70057,1,"FT, degree-related",1139.9156,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,107000.0,0.0
+70078,0,Part-time,192.1201,Master's,CS,2020,3,1,21,0,2.0,Other field,Graduate,Female,White,US-born,45000.0,0.0
+70100,1,"FT, degree-related",125.2874,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,95000.0,1.0
+70101,1,"FT, degree-related",233.0498,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,55000.0,1.0
+70198,1,"FT, degree-related",88.1808,Master's,CS,2019,4,1,24,0,5.0,Computer/math,Graduate,Male,Asian,Foreign-born,180000.0,0.0
+70214,1,"FT, degree-related",1124.8263,Bachelor's,Stats/OR/Applied math,2021,2,1,21,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,80000.0,1.0
+70216,1,"FT, degree-related",146.6451,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,152000.0,1.0
+70234,1,"FT, degree-related",867.4624,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,65000.0,0.0
+70262,1,"FT, degree-related",178.5948,Master's,CS,2018,5,1,48,1,,No BA record,Below bachelor's,Male,White,US-born,91273.0,1.0
+70307,0,Part-time,371.5256,Master's,Stats/OR/Applied math,2022,1,1,22,0,3.0,Computer/math,Below bachelor's,Male,White,US-born,28000.0,0.0
+70309,1,"FT, degree-related",306.2058,Master's,Stats/OR/Applied math,2019,4,1,21,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,88000.0,0.0
+70317,1,"FT, degree-related",151.7116,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,103000.0,1.0
+70400,0,Part-time,944.1653,Master's,Stats/OR/Applied math,2022,1,1,25,0,4.0,Other field,Graduate,Female,Black,US-born,118000.0,1.0
+70436,0,"FT, not related",284.0264,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,7680.0,0.0
+70446,1,"FT, degree-related",2352.1156,Bachelor's,Stats/OR/Applied math,2019,4,1,27,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,92000.0,0.0
+70459,1,"FT, degree-related",985.9932,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,103750.0,0.0
+70468,1,"FT, degree-related",344.1533,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,White,US-born,166692.0,0.0
+70474,1,"FT, degree-related",298.8499,Master's,CS,2019,4,1,26,0,7.0,Other field,Bachelor's,Male,White,US-born,80000.0,0.0
+70485,1,"FT, degree-related",604.2723,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,145000.0,1.0
+70531,0,"FT, not related",300.4332,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,15000.0,0.0
+70565,0,Unemployed,7212.6585,Master's,Stats/OR/Applied math,2021,2,1,34,1,,No BA record,Below bachelor's,Female,White,US-born,,
+70592,1,"FT, degree-related",4998.1584,Bachelor's,CS,2020,3,1,27,0,0.0,Computer/math,Graduate,Male,White,US-born,92000.0,0.0
+70650,0,Unemployed,67.9523,Master's,Stats/OR/Applied math,2020,3,1,23,0,3.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,,
+70675,1,"FT, degree-related",355.7131,Bachelor's,CS,2018,5,0,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,135000.0,1.0
+70682,1,"FT, degree-related",1376.7572,Master's,CS,2022,1,1,21,0,1.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,150000.0,1.0
+70716,1,"FT, degree-related",484.5096,Master's,Stats/OR/Applied math,2018,5,1,24,1,,No BA record,Below bachelor's,Male,Hispanic,US-born,130000.0,0.0
+70766,1,"FT, degree-related",487.693,Master's,CS,2019,4,1,49,0,5.0,Computer/math,Below bachelor's,Male,White,US-born,162000.0,1.0
+70773,1,"FT, degree-related",1188.2604,Bachelor's,CS,2019,4,1,42,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,115000.0,1.0
+70789,1,"FT, degree-related",523.8608,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,130000.0,1.0
+70819,1,"FT, degree-related",92.8698,Master's,CS,2018,5,1,20,0,1.0,Engineering,Graduate,Female,Asian,Foreign-born,156992.0,0.0
+70876,1,"FT, degree-related",385.6068,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,88000.0,0.0
+70895,1,"FT, degree-related",135.0083,Master's,CS,2020,3,1,21,0,2.0,Computer/math,Graduate,Male,White,US-born,50000.0,0.0
+70917,1,"FT, degree-related",438.5451,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90000.0,0.0
+71005,1,"FT, degree-related",166.3083,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,76168.0,0.0
+71045,1,"FT, degree-related",927.1999,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Graduate,Female,Other/multiple,US-born,97000.0,1.0
+71100,1,"FT, degree-related",100.2002,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,85000.0,0.0
+71103,0,"FT, not related",135.663,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,39000.0,0.0
+71140,1,"FT, degree-related",306.7543,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,160000.0,0.0
+71157,0,"FT, not related",86.3832,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,54000.0,0.0
+71200,1,"FT, degree-related",699.9878,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,100000.0,1.0
+71250,0,Part-time,243.9209,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,100000.0,0.0
+71254,1,"FT, degree-related",572.7975,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,95000.0,0.0
+71311,1,"FT, degree-related",47.5526,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,70000.0,0.0
+71330,1,"FT, degree-related",230.3394,Master's,CS,2021,2,1,21,0,2.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,60000.0,0.0
+71334,1,"FT, degree-related",408.7319,Master's,CS,2022,1,1,23,0,4.0,Other field,Graduate,Male,White,US-born,105000.0,1.0
+71406,1,"FT, degree-related",139.5095,Master's,CS,2021,2,1,24,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,34800.0,0.0
+71430,1,"FT, degree-related",385.9785,Bachelor's,Stats/OR/Applied math,2018,5,1,20,0,0.0,Computer/math,Graduate,Female,Asian,US-born,97000.0,0.0
+71520,1,"FT, degree-related",123.417,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,83000.0,0.0
+71559,1,"FT, degree-related",120.726,Master's,CS,2019,4,1,21,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,181000.0,0.0
+71565,1,"FT, degree-related",452.2112,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,120000.0,1.0
+71598,0,Unemployed,2805.4921,Master's,CS,2019,4,0,29,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,,
+71679,1,"FT, degree-related",138.008,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,149000.0,1.0
+71693,1,"FT, degree-related",328.6569,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,68000.0,0.0
+71798,1,"FT, degree-related",936.1961,Master's,Stats/OR/Applied math,2021,2,1,27,0,8.0,Computer/math,Bachelor's,Male,White,US-born,150000.0,0.0
+71800,1,"FT, degree-related",81.9053,Bachelor's,Stats/OR/Applied math,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,68000.0,0.0
+71836,1,"FT, degree-related",404.321,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,45000.0,0.0
+71851,1,"FT, degree-related",49.2836,Bachelor's,CS,2018,5,0,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,27120.0,0.0
+71862,1,"FT, degree-related",388.6369,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,97000.0,0.0
+71910,0,Unemployed,11018.644,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Not applicable,Male,White,US-born,,
+71952,1,"FT, degree-related",407.9477,Master's,CS,2021,2,1,25,0,5.0,Computer/math,Graduate,Male,Asian,Foreign-born,100000.0,0.0
+71979,1,"FT, degree-related",318.3071,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,83000.0,0.0
+71980,1,"FT, degree-related",3602.8493,Bachelor's,CS,2020,3,1,51,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,166000.0,0.0
+72007,0,"FT, not related",68.4927,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,26000.0,0.0
+72054,1,"FT, degree-related",138.7938,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,60000.0,0.0
+72055,1,"FT, degree-related",53.8479,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,75000.0,1.0
+72092,1,"FT, degree-related",1447.8649,Bachelor's,CS,2021,2,1,28,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,120100.0,0.0
+72130,1,"FT, degree-related",60.3404,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,150000.0,1.0
+72141,1,"FT, degree-related",86.347,Master's,CS,2019,4,1,24,0,5.0,Other field,Below bachelor's,Male,White,US-born,105000.0,0.0
+72155,1,"FT, degree-related",397.4894,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,52000.0,0.0
+72163,1,"FT, degree-related",304.4841,Master's,Stats/OR/Applied math,2020,3,1,23,0,0.0,Computer/math,Bachelor's,Male,White,US-born,100000.0,1.0
+72195,1,"FT, degree-related",67.7675,Master's,CS,2018,5,1,23,0,3.0,Computer/math,Graduate,Male,White,US-born,87000.0,0.0
+72204,1,"FT, degree-related",239.0121,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,60000.0,0.0
+72208,1,"FT, degree-related",279.6569,Master's,Stats/OR/Applied math,2018,5,1,22,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,150000.0,0.0
+72260,1,"FT, degree-related",402.4258,Bachelor's,CS,2019,4,1,35,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,90000.0,1.0
+72291,1,"FT, degree-related",333.0984,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,235000.0,1.0
+72299,0,"FT, not related",556.7805,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,33940.0,0.0
+72305,1,"FT, degree-related",333.0984,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,81000.0,0.0
+72307,1,"FT, degree-related",418.7996,Master's,CS,2019,4,1,24,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,120000.0,0.0
+72320,1,"FT, degree-related",5462.7979,Master's,CS,2022,1,1,23,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,115000.0,0.0
+72321,1,"FT, degree-related",943.7035,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,827838.0,0.0
+72324,0,Unemployed,171.1315,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,,
+72326,1,"FT, degree-related",587.4687,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,112000.0,1.0
+72332,0,Part-time,472.6788,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,17000.0,0.0
+72392,0,Part-time,365.4495,Master's,CS,2022,1,1,20,0,2.0,Computer/math,Graduate,Female,White,US-born,95000.0,1.0
+72401,1,"FT, degree-related",2465.2978,Bachelor's,CS,2021,2,1,42,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,56000.0,1.0
+72404,1,"FT, degree-related",978.1137,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,98000.0,1.0
+72442,1,"FT, degree-related",1051.9675,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,130000.0,0.0
+72498,1,"FT, degree-related",71.7803,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,65500.0,1.0
+72502,0,"FT, not related",275.0633,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,30000.0,0.0
+72522,1,"FT, degree-related",159.254,Master's,CS,2022,1,1,24,0,2.0,Computer/math,Below bachelor's,Male,White,Foreign-born,82000.0,1.0
+72558,1,"FT, degree-related",1383.9741,Master's,CS,2022,1,1,21,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,129000.0,1.0
+72614,1,"FT, degree-related",1628.157,Bachelor's,CS,2018,5,1,31,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,72000.0,0.0
+72616,1,"FT, degree-related",65.4144,Master's,CS,2019,4,1,23,0,4.0,Computer/math,Bachelor's,Female,White,US-born,202000.0,1.0
+72635,1,"FT, degree-related",62.2794,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,182000.0,0.0
+72755,1,"FT, degree-related",651.5782,Bachelor's,CS,2020,3,1,48,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,58000.0,1.0
+72771,1,"FT, degree-related",1080.6375,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,57000.0,1.0
+72792,1,"FT, degree-related",341.3241,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,70000.0,1.0
+72876,1,"FT, degree-related",1984.4983,Bachelor's,CS,2019,4,1,51,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,240000.0,1.0
+72909,1,"FT, degree-related",613.5086,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,85000.0,0.0
+72961,1,"FT, degree-related",40.1977,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,110000.0,0.0
+72965,1,"FT, degree-related",2763.9874,Master's,CS,2021,2,1,21,1,,No BA record,Graduate,Female,Black,US-born,85000.0,0.0
+73001,1,"FT, degree-related",262.9906,Master's,CS,2021,2,1,24,1,,No BA record,Below bachelor's,Male,Asian,US-born,50000.0,0.0
+73097,0,Part-time,771.6176,Master's,CS,2021,2,1,23,0,2.0,Other field,Below bachelor's,Male,White,US-born,13000.0,0.0
+73100,1,"FT, degree-related",775.4312,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,90000.0,1.0
+73152,1,"FT, degree-related",494.4239,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,95000.0,0.0
+73153,1,"FT, degree-related",55.0452,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,50000.0,0.0
+73319,1,"FT, degree-related",141.0911,Master's,CS,2021,2,1,23,0,5.0,Other field,Bachelor's,Male,Asian,Foreign-born,115000.0,0.0
+73321,1,"FT, degree-related",388.6369,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,120000.0,1.0
+73372,0,Part-time,61.5105,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,Other/multiple,Foreign-born,140000.0,0.0
+73427,1,"FT, degree-related",1096.6534,Master's,CS,2021,2,1,39,0,2.0,Computer/math,Not applicable,Male,White,US-born,113900.0,0.0
+73455,0,"FT, not related",1084.7959,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,35000.0,0.0
+73457,1,"FT, degree-related",101.1028,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,60000.0,0.0
+73513,1,"FT, degree-related",205.8561,Master's,CS,2021,2,1,22,1,,No BA record,Bachelor's,Male,Hispanic,US-born,75000.0,0.0
+73590,1,"FT, degree-related",55.9681,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,85000.0,1.0
+73600,0,Unemployed,1107.0728,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,,
+73664,1,"FT, degree-related",964.2771,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,Black,US-born,95000.0,1.0
+73669,1,"FT, degree-related",32.7635,Master's,Stats/OR/Applied math,2019,4,1,21,0,2.0,Other field,Below bachelor's,Male,Asian,Foreign-born,155000.0,0.0
+73712,1,"FT, degree-related",838.8266,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,45000.0,0.0
+73736,1,"FT, degree-related",105.4349,Master's,CS,2022,1,1,23,0,4.0,Computer/math,Bachelor's,Male,Black,US-born,80000.0,1.0
+73808,1,"FT, degree-related",244.1064,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,40000.0,0.0
+73888,1,"FT, degree-related",809.4558,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Other/multiple,US-born,89000.0,1.0
+73976,1,"FT, degree-related",81.2956,Master's,CS,2020,3,1,20,0,2.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,37000.0,1.0
+74007,1,"FT, degree-related",403.1513,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,85000.0,1.0
+74058,1,"FT, degree-related",54.4204,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,136850.0,1.0
+74061,0,"FT, not related",1038.5272,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,36483.0,0.0
+74070,1,"FT, degree-related",327.0604,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,120000.0,1.0
+74083,1,"FT, degree-related",176.332,Master's,CS,2021,2,1,23,0,2.0,Computer/math,Graduate,Male,White,US-born,85000.0,0.0
+74102,1,"FT, degree-related",181.5842,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,116000.0,0.0
+74104,1,"FT, degree-related",385.2253,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,180000.0,1.0
+74105,1,"FT, degree-related",77.7385,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,180000.0,0.0
+74120,1,"FT, degree-related",368.1927,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,93000.0,1.0
+74132,1,"FT, degree-related",232.6829,Master's,CS,2022,1,1,27,0,4.0,Computer/math,Below bachelor's,Male,White,US-born,165000.0,0.0
+74162,1,"FT, degree-related",181.5207,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,94000.0,0.0
+74168,1,"FT, degree-related",1427.6766,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,69756.0,0.0
+74194,1,"FT, degree-related",329.2443,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,135000.0,0.0
+74196,1,"FT, degree-related",159.3335,Master's,CS,2020,3,1,21,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,140000.0,0.0
+74197,0,Part-time,2476.0384,Bachelor's,CS,2020,3,0,26,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,200000.0,1.0
+74211,1,"FT, degree-related",278.7049,Master's,CS,2018,5,0,23,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,140000.0,0.0
+74223,1,"FT, degree-related",204.6148,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,40000.0,0.0
+74242,1,"FT, degree-related",41.9099,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,57000.0,0.0
+74291,1,"FT, degree-related",83.3969,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,30000.0,0.0
+74299,1,"FT, degree-related",601.9068,Master's,CS,2022,1,1,24,0,4.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,100000.0,0.0
+74344,1,"FT, degree-related",723.8494,Master's,CS,2021,2,1,44,0,26.0,Engineering,Below bachelor's,Male,Hispanic,Foreign-born,84000.0,0.0
+74361,1,"FT, degree-related",817.5732,Master's,CS,2018,5,1,26,0,5.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,140000.0,0.0
+74382,1,"FT, degree-related",810.7384,Master's,CS,2022,1,1,23,0,2.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,129000.0,0.0
+74386,1,"FT, degree-related",46.2266,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,111000.0,0.0
+74421,1,"FT, degree-related",59.5258,Bachelor's,Stats/OR/Applied math,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,93000.0,0.0
+74430,0,Unemployed,119.7767,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,,
+74488,1,"FT, degree-related",112.7703,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,130000.0,1.0
+74511,1,"FT, degree-related",52.7055,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,90000.0,1.0
+74517,1,"FT, degree-related",111.7597,Master's,CS,2019,4,1,45,0,13.0,Computer/math,Below bachelor's,Male,Black,US-born,107000.0,0.0
+74530,1,"FT, degree-related",115.7438,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,108000.0,0.0
+74531,1,"FT, degree-related",299.5977,Master's,CS,2018,5,1,23,1,,No BA record,Graduate,Male,Asian,Foreign-born,168000.0,1.0
+74556,1,"FT, degree-related",575.7855,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,120000.0,1.0
+74569,1,"FT, degree-related",165.6632,Master's,CS,2020,3,1,20,0,5.0,Engineering,Graduate,Male,Asian,Foreign-born,165000.0,1.0
+74583,1,"FT, degree-related",1210.966,Master's,CS,2022,1,1,21,0,2.0,Computer/math,Graduate,Male,Asian,Foreign-born,148400.0,0.0
+74589,1,"FT, degree-related",141.348,Master's,CS,2020,3,1,25,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,125000.0,0.0
+74590,1,"FT, degree-related",177.1424,Master's,CS,2019,4,1,21,1,,No BA record,Graduate,Male,Asian,Foreign-born,160000.0,0.0
+74593,1,"FT, degree-related",695.9371,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,168000.0,1.0
+74597,1,"FT, degree-related",130.8732,Master's,CS,2019,4,1,19,1,,No BA record,Graduate,Female,Asian,US-born,179000.0,1.0
+74632,1,"FT, degree-related",51.6502,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,120000.0,0.0
+74636,1,"FT, degree-related",1224.6925,Master's,Stats/OR/Applied math,2019,4,1,27,0,1.0,Other field,Graduate,Male,White,US-born,72000.0,1.0
+74691,0,Unemployed,361.5726,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,,
+74693,0,"FT, not related",1975.7686,Bachelor's,CS,2019,4,1,43,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,79000.0,0.0
+74758,1,"FT, degree-related",83.4202,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,50000.0,1.0
+74863,1,"FT, degree-related",732.265,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,87000.0,1.0
+74865,1,"FT, degree-related",1045.1492,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,95000.0,1.0
+74882,1,"FT, degree-related",437.1138,Master's,CS,2018,5,1,24,0,5.0,Engineering,Graduate,Male,Asian,Foreign-born,200000.0,0.0
+74997,0,Part-time,91.2504,Master's,CS,2021,2,1,26,0,7.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,37000.0,0.0
+75032,0,Part-time,1530.7408,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,25000.0,0.0
+75054,1,"FT, degree-related",301.7186,Bachelor's,CS,2018,5,1,33,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,120000.0,0.0
+75069,1,"FT, degree-related",150.3484,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,Black,Foreign-born,112000.0,0.0
+75127,1,"FT, degree-related",84.6165,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,37104.0,1.0
+75150,1,"FT, degree-related",291.2068,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Graduate,Female,Asian,US-born,168000.0,0.0
+75151,1,"FT, degree-related",1463.1621,Master's,CS,2019,4,1,38,0,19.0,Computer/math,Graduate,Male,White,US-born,169000.0,0.0
+75179,0,Part-time,87.6131,Master's,CS,2022,1,1,24,0,4.0,Engineering,Bachelor's,Male,Other/multiple,Foreign-born,30000.0,0.0
+75230,1,"FT, degree-related",672.1588,Bachelor's,CS,2021,2,1,60,0,14.0,Computer/math,Below bachelor's,Female,White,US-born,125000.0,0.0
+75244,1,"FT, degree-related",143.9746,Master's,Stats/OR/Applied math,2019,4,1,21,1,,No BA record,Graduate,Male,White,US-born,96790.0,1.0
+75273,1,"FT, degree-related",727.9528,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,41000.0,0.0
+75355,0,Unemployed,311.8656,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,,
+75358,1,"FT, degree-related",54.3412,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,50000.0,0.0
+75378,1,"FT, degree-related",261.1062,Master's,CS,2019,4,1,21,1,,No BA record,Not applicable,Male,Asian,Foreign-born,131000.0,1.0
+75401,1,"FT, degree-related",438.1032,Master's,CS,2021,2,1,22,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,145000.0,0.0
+75450,1,"FT, degree-related",806.2018,Master's,CS,2019,4,1,34,1,,No BA record,Not applicable,Male,Hispanic,Foreign-born,200.0,0.0
+75488,1,"FT, degree-related",355.0108,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Female,White,Foreign-born,43000.0,0.0
+75513,1,"FT, degree-related",131.8856,Master's,Stats/OR/Applied math,2020,3,1,21,0,2.0,Computer/math,Graduate,Male,Other/multiple,Foreign-born,122766.0,0.0
+75523,1,"FT, degree-related",526.621,Master's,Stats/OR/Applied math,2020,3,1,22,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,80000.0,0.0
+75527,1,"FT, degree-related",404.4708,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,90000.0,1.0
+75589,1,"FT, degree-related",307.0478,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,87000.0,1.0
+75606,0,"FT, not related",1133.8748,Master's,CS,2020,3,1,36,1,,No BA record,Bachelor's,Male,Hispanic,US-born,94000.0,1.0
+75615,1,"FT, degree-related",1141.4721,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Female,Asian,US-born,110000.0,0.0
+75628,1,"FT, degree-related",753.3691,Bachelor's,Stats/OR/Applied math,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,55000.0,1.0
+75641,1,"FT, degree-related",1572.2071,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,99500.0,0.0
+75668,1,"FT, degree-related",91.1801,Master's,CS,2020,3,1,23,0,4.0,Other field,Below bachelor's,Male,White,US-born,75000.0,0.0
+75703,1,"FT, degree-related",182.9053,Master's,Stats/OR/Applied math,2021,2,1,26,0,6.0,Other field,Bachelor's,Male,White,Foreign-born,96000.0,0.0
+75708,1,"FT, degree-related",95.4741,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,40000.0,0.0
+75756,1,"FT, degree-related",55.0413,Master's,CS,2018,5,1,22,1,,No BA record,Below bachelor's,Male,Black,US-born,159000.0,1.0
+75795,1,"FT, degree-related",638.8047,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Bachelor's,Male,White,US-born,72000.0,1.0
+75812,1,"FT, degree-related",157.1422,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,101856.0,1.0
+75818,1,"FT, degree-related",182.038,Master's,CS,2022,1,1,23,0,4.0,Computer/math,Graduate,Male,White,US-born,77000.0,1.0
+75843,1,"FT, degree-related",117.278,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,108000.0,1.0
+75880,1,"FT, degree-related",897.0443,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Graduate,Male,White,US-born,59000.0,1.0
+75888,1,"FT, degree-related",467.1403,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,79000.0,1.0
+75903,1,"FT, degree-related",411.7874,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,82000.0,0.0
+75931,1,"FT, degree-related",219.5666,Bachelor's,CS,2019,4,1,36,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,75000.0,0.0
+76012,1,"FT, degree-related",3135.8784,Bachelor's,CS,2018,5,1,24,0,0.0,Computer/math,Graduate,Male,White,US-born,153000.0,1.0
+76045,1,"FT, degree-related",181.1408,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,167000.0,0.0
+76062,1,"FT, degree-related",192.4273,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,163000.0,1.0
+76064,1,"FT, degree-related",122.33,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,73000.0,1.0
+76111,1,"FT, degree-related",44.0224,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,65000.0,1.0
+76130,1,"FT, degree-related",511.0626,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,0.0,1.0
+76143,1,"FT, degree-related",331.8225,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,73860.0,1.0
+76152,1,"FT, degree-related",189.4184,Master's,CS,2018,5,1,22,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,110000.0,0.0
+76160,1,"FT, degree-related",108.2599,Master's,CS,2020,3,1,20,0,1.0,Other field,Bachelor's,Female,Asian,Foreign-born,130000.0,0.0
+76206,1,"FT, degree-related",433.9954,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Female,White,US-born,20000.0,0.0
+76276,1,"FT, degree-related",554.5493,Master's,CS,2018,5,0,25,0,6.0,Computer/math,Bachelor's,Male,White,US-born,180000.0,0.0
+76296,1,"FT, degree-related",74.1768,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,63000.0,1.0
+76381,1,"FT, degree-related",61.9298,Master's,CS,2021,2,1,21,0,2.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,135000.0,0.0
+76387,1,"FT, degree-related",468.356,Bachelor's,Stats/OR/Applied math,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,65766.0,1.0
+76412,1,"FT, degree-related",173.4847,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,172480.0,1.0
+76414,1,"FT, degree-related",299.5615,Bachelor's,CS,2018,5,1,37,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,130000.0,1.0
+76433,1,"FT, degree-related",1739.7504,Master's,CS,2019,4,1,36,1,,No BA record,Below bachelor's,Male,White,Foreign-born,236000.0,1.0
+76446,1,"FT, degree-related",461.4929,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,135600.0,0.0
+76456,0,Part-time,65.2129,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,220000.0,1.0
+76482,1,"FT, degree-related",54.4077,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,80000.0,1.0
+76484,0,Unemployed,104.9173,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,,
+76508,1,"FT, degree-related",80.6151,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,109000.0,0.0
+76553,1,"FT, degree-related",81.3068,Master's,CS,2018,5,1,21,0,2.0,Engineering,Graduate,Female,Asian,Foreign-born,240000.0,1.0
+76578,1,"FT, degree-related",87.0854,Master's,CS,2019,4,1,20,0,2.0,Other field,Bachelor's,Male,White,Foreign-born,150000.0,0.0
+76585,1,"FT, degree-related",136.1691,Master's,CS,2021,2,1,22,0,3.0,Computer/math,Graduate,Male,Asian,Foreign-born,152000.0,0.0
+76586,1,"FT, degree-related",102.7009,Master's,CS,2019,4,1,21,0,2.0,Other field,Bachelor's,Male,Asian,Foreign-born,168000.0,1.0
+76605,1,"FT, degree-related",422.4964,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,100000.0,1.0
+76624,1,"FT, degree-related",76.7242,Master's,CS,2020,3,1,28,0,9.0,Computer/math,Graduate,Male,Hispanic,US-born,134000.0,1.0
+76626,0,Part-time,5691.5603,Bachelor's,CS,2021,2,1,24,0,2.0,Other field,Graduate,Male,Other/multiple,US-born,48000.0,0.0
+76628,1,"FT, degree-related",280.5918,Bachelor's,CS,2019,4,1,24,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,63600.0,0.0
+76635,1,"FT, degree-related",369.1113,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,130000.0,0.0
+76636,1,"FT, degree-related",76.6085,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,150000.0,0.0
+76653,1,"FT, degree-related",437.9449,Master's,CS,2020,3,1,53,0,28.0,Other field,Graduate,Male,White,US-born,110000.0,0.0
+76680,0,Unemployed,4165.2642,Bachelor's,Stats/OR/Applied math,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,,
+76683,1,"FT, degree-related",722.5209,Master's,Stats/OR/Applied math,2021,2,1,32,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,82000.0,0.0
+76685,1,"FT, degree-related",84.6406,Master's,CS,2018,5,1,20,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,127000.0,1.0
+76803,0,Part-time,552.3998,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Graduate,Male,White,US-born,18876.0,0.0
+76831,1,"FT, degree-related",680.9598,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,115000.0,0.0
+76847,1,"FT, degree-related",96.1479,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Not applicable,Female,White,Foreign-born,100000.0,0.0
+76883,1,"FT, degree-related",142.359,Master's,CS,2021,2,1,21,0,3.0,Computer/math,Graduate,Male,White,US-born,140000.0,0.0
+76892,1,"FT, degree-related",933.6823,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,70000.0,0.0
+76926,1,"FT, degree-related",69.6135,Master's,Stats/OR/Applied math,2019,4,1,23,0,3.0,Computer/math,Bachelor's,Female,White,Foreign-born,130000.0,1.0
+76960,1,"FT, degree-related",295.2507,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,53000.0,0.0
+77067,0,Unemployed,277.5151,Master's,CS,2022,1,1,26,0,6.0,Other field,Bachelor's,Male,Black,US-born,,
+77082,1,"FT, degree-related",311.3587,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Not applicable,Male,Black,Foreign-born,89000.0,0.0
+77090,1,"FT, degree-related",87.9053,Master's,CS,2020,3,1,23,0,4.0,Engineering,Graduate,Male,White,US-born,180000.0,0.0
+77111,1,"FT, degree-related",275.7853,Bachelor's,CS,2019,4,0,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,45000.0,1.0
+77163,1,"FT, degree-related",102.1962,Master's,CS,2019,4,1,22,0,4.0,Computer/math,Graduate,Male,Black,Foreign-born,126000.0,1.0
+77165,1,"FT, degree-related",286.7035,Master's,CS,2019,4,1,19,0,0.0,Engineering,Graduate,Male,Asian,Foreign-born,200000.0,0.0
+77172,1,"FT, degree-related",335.2629,Master's,Stats/OR/Applied math,2020,3,1,23,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,130000.0,0.0
+77307,1,"FT, degree-related",764.6635,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,10000.0,0.0
+77347,1,"FT, degree-related",320.6188,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,78600.0,0.0
+77374,1,"FT, degree-related",249.5059,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,150000.0,1.0
+77382,1,"FT, degree-related",548.0863,Bachelor's,CS,2018,5,1,28,0,0.0,Computer/math,Not applicable,Female,Black,US-born,62000.0,0.0
+77394,1,"FT, degree-related",205.5155,Master's,CS,2019,4,1,24,1,,No BA record,Graduate,Female,Asian,Foreign-born,196000.0,0.0
+77402,1,"FT, degree-related",519.6444,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,150000.0,1.0
+77439,0,"FT, not related",514.2028,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,60000.0,0.0
+77523,1,"FT, degree-related",286.2489,Bachelor's,CS,2018,5,1,26,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,65000.0,0.0
+77541,1,"FT, degree-related",1155.8315,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,79000.0,0.0
+77551,1,"FT, degree-related",42.7698,Master's,CS,2021,2,1,25,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,101200.0,0.0
+77604,1,"FT, degree-related",99.1951,Master's,CS,2018,5,1,23,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,11500.0,0.0
+77658,1,"FT, degree-related",1172.5123,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,104500.0,0.0
+77766,1,"FT, degree-related",943.0788,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,55000.0,0.0
+77783,1,"FT, degree-related",348.9495,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,56000.0,0.0
+77784,1,"FT, degree-related",3619.6788,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,50000.0,0.0
+77813,1,"FT, degree-related",698.6982,Master's,CS,2022,1,1,21,0,2.0,Computer/math,Graduate,Male,White,US-born,84000.0,0.0
+77835,1,"FT, degree-related",64.1951,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,85000.0,0.0
+77856,1,"FT, degree-related",289.782,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,100000.0,1.0
+77897,0,Unemployed,1230.028,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Graduate,Female,White,US-born,,
+78002,1,"FT, degree-related",250.2707,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,40000.0,0.0
+78013,0,Unemployed,449.5321,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,,
+78027,1,"FT, degree-related",304.5039,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,102000.0,1.0
+78049,1,"FT, degree-related",268.8955,Master's,Stats/OR/Applied math,2020,3,1,25,1,,No BA record,Graduate,Female,Asian,Foreign-born,71150.0,0.0
+78057,1,"FT, degree-related",6077.7844,Bachelor's,CS,2021,2,1,36,0,0.0,Computer/math,Graduate,Male,White,US-born,145000.0,0.0
+78063,1,"FT, degree-related",55.7826,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,81000.0,0.0
+78077,1,"FT, degree-related",1208.2661,Master's,CS,2019,4,1,26,0,3.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,220000.0,1.0
+78087,1,"FT, degree-related",88.8393,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,73240.0,0.0
+78090,1,"FT, degree-related",107.6928,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,105000.0,0.0
+78131,1,"FT, degree-related",112.7469,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,160000.0,0.0
+78143,1,"FT, degree-related",594.9633,Master's,CS,2020,3,1,22,1,,No BA record,Not applicable,Male,Asian,Foreign-born,200000.0,0.0
+78144,1,"FT, degree-related",109.2752,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,156000.0,0.0
+78146,1,"FT, degree-related",91.8167,Bachelor's,CS,2018,5,0,19,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,170000.0,0.0
+78147,1,"FT, degree-related",245.6661,Bachelor's,CS,2019,4,0,19,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,134000.0,0.0
+78157,1,"FT, degree-related",129.9427,Master's,CS,2020,3,1,24,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,173000.0,1.0
+78160,1,"FT, degree-related",160.3112,Master's,CS,2019,4,1,20,0,1.0,Computer/math,Not applicable,Male,White,US-born,186000.0,0.0
+78163,0,"FT, not related",43.16,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,98000.0,1.0
+78197,1,"FT, degree-related",92.7749,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,80000.0,1.0
+78301,1,"FT, degree-related",359.414,Master's,CS,2021,2,1,26,1,,No BA record,Graduate,Male,Hispanic,US-born,135000.0,1.0
+78345,1,"FT, degree-related",129.9443,Master's,Stats/OR/Applied math,2020,3,1,20,0,1.0,Computer/math,Bachelor's,Female,White,US-born,91000.0,0.0
+78357,1,"FT, degree-related",70.8577,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,116000.0,0.0
+78358,1,"FT, degree-related",131.2359,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,60000.0,0.0
+78399,1,"FT, degree-related",45.0043,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,52000.0,0.0
+78449,1,"FT, degree-related",519.8292,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,109000.0,0.0
+78471,1,"FT, degree-related",106.8702,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Not applicable,Male,Asian,Foreign-born,60000.0,0.0
+78489,1,"FT, degree-related",139.0777,Master's,CS,2018,5,1,22,0,2.0,Other field,Bachelor's,Male,White,US-born,150000.0,0.0
+78500,1,"FT, degree-related",19.4214,Master's,CS,2018,5,1,36,0,15.0,Other field,Below bachelor's,Male,Hispanic,US-born,125000.0,1.0
+78528,0,"FT, not related",166.6583,Master's,CS,2018,5,1,21,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,370000.0,0.0
+78550,0,Part-time,344.1533,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Graduate,Male,White,US-born,50000.0,0.0
+78560,1,"FT, degree-related",390.9454,Master's,CS,2018,5,1,22,1,,No BA record,Graduate,Male,Asian,Foreign-born,181000.0,0.0
+78571,1,"FT, degree-related",294.3137,Master's,CS,2021,2,1,21,0,1.0,Computer/math,Graduate,Male,Asian,US-born,40000.0,0.0
+78577,1,"FT, degree-related",2541.6184,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,72000.0,0.0
+78578,1,"FT, degree-related",269.2777,Master's,CS,2019,4,1,23,0,2.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,170000.0,0.0
+78579,1,"FT, degree-related",792.2768,Master's,CS,2018,5,1,21,1,,No BA record,Graduate,Female,Asian,US-born,400000.0,0.0
+78624,1,"FT, degree-related",1479.4421,Master's,Stats/OR/Applied math,2022,1,1,20,0,1.0,Other field,Graduate,Male,Black,US-born,62500.0,1.0
+78723,1,"FT, degree-related",460.1311,Master's,CS,2018,5,1,40,0,4.0,Engineering,Bachelor's,Female,White,US-born,87905.0,1.0
+78754,1,"FT, degree-related",71.486,Master's,CS,2020,3,1,43,0,4.0,Other field,Below bachelor's,Male,White,US-born,87000.0,0.0
+78778,1,"FT, degree-related",68.7135,Master's,CS,2019,4,1,23,1,,No BA record,Bachelor's,Male,Hispanic,US-born,70000.0,0.0
+78826,1,"FT, degree-related",78.1171,Master's,CS,2019,4,1,31,0,6.0,Computer/math,Below bachelor's,Male,Black,US-born,114911.0,0.0
+78848,1,"FT, degree-related",268.2614,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,White,US-born,150000.0,0.0
+78877,1,"FT, degree-related",158.87,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,89000.0,1.0
+78881,1,"FT, degree-related",2923.6762,Bachelor's,Stats/OR/Applied math,2021,2,1,20,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,21000.0,1.0
+78884,0,Part-time,276.3215,Bachelor's,CS,2018,5,1,30,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,6000.0,0.0
+78903,1,"FT, degree-related",243.8933,Master's,CS,2020,3,1,21,1,,No BA record,Graduate,Female,Asian,Foreign-born,159000.0,0.0
+78919,1,"FT, degree-related",56.9432,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,190000.0,0.0
+78922,1,"FT, degree-related",126.6829,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,115000.0,0.0
+78928,0,Unemployed,541.3204,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,,
+79029,1,"FT, degree-related",37.4081,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,100000.0,1.0
+79119,1,"FT, degree-related",727.9528,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,50000.0,0.0
+79170,1,"FT, degree-related",979.5173,Master's,CS,2022,1,1,29,0,11.0,Other field,Below bachelor's,Male,White,US-born,160000.0,1.0
+79181,0,Unemployed,231.015,Master's,CS,2019,4,1,24,1,,No BA record,Below bachelor's,Female,White,US-born,,
+79214,1,"FT, degree-related",588.0434,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,130000.0,0.0
+79215,1,"FT, degree-related",534.9353,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,140000.0,1.0
+79231,1,"FT, degree-related",153.858,Master's,CS,2020,3,1,21,0,2.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,105000.0,0.0
+79256,0,Part-time,62.0027,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,150000.0,1.0
+79262,1,"FT, degree-related",96.2877,Master's,Stats/OR/Applied math,2021,2,1,22,0,3.0,Computer/math,Graduate,Male,Asian,Foreign-born,180000.0,0.0
+79272,1,"FT, degree-related",74.3088,Master's,CS,2018,5,1,21,0,2.0,Engineering,Bachelor's,Male,Asian,Foreign-born,105000.0,0.0
+79288,0,Part-time,3990.2043,Bachelor's,Stats/OR/Applied math,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,14000.0,1.0
+79299,1,"FT, degree-related",380.5893,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,73900.0,1.0
+79302,1,"FT, degree-related",44.9289,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,80000.0,0.0
+79371,1,"FT, degree-related",33.4833,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,125000.0,1.0
+79408,1,"FT, degree-related",59.2151,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Black,Foreign-born,107000.0,1.0
+79410,0,"FT, not related",1124.0804,Master's,CS,2018,5,1,28,0,3.0,Computer/math,Bachelor's,Male,White,Foreign-born,113000.0,0.0
+79445,1,"FT, degree-related",66.2841,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Not applicable,Male,White,Foreign-born,159500.0,1.0
+79479,1,"FT, degree-related",1663.416,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,102000.0,0.0
+79487,1,"FT, degree-related",54.3369,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,130000.0,0.0
+79510,1,"FT, degree-related",609.2359,Master's,CS,2019,4,1,21,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,116000.0,1.0
+79521,1,"FT, degree-related",2740.7827,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,Asian,US-born,66800.0,0.0
+79525,1,"FT, degree-related",129.1696,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,46000.0,0.0
+79594,0,"FT, not related",109.1286,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,62400.0,1.0
+79703,1,"FT, degree-related",43.2877,Master's,CS,2022,1,1,28,0,5.0,Other field,Bachelor's,Male,White,US-born,160000.0,1.0
+79704,1,"FT, degree-related",95.0396,Master's,CS,2020,3,1,37,1,,No BA record,Below bachelor's,Male,Hispanic,Foreign-born,206000.0,0.0
+79737,1,"FT, degree-related",149.7315,Master's,Stats/OR/Applied math,2020,3,1,23,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,99000.0,0.0
+79762,0,"FT, not related",480.1589,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,40786.0,0.0
+79785,1,"FT, degree-related",693.5706,Master's,CS,2018,5,1,21,0,2.0,Computer/math,Below bachelor's,Male,White,US-born,98135.0,1.0
+79878,0,Unemployed,633.9915,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,,
+79891,1,"FT, degree-related",238.5985,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,86000.0,0.0
+79943,1,"FT, degree-related",77.421,Master's,CS,2020,3,1,23,0,3.0,Other field,Graduate,Female,Other/multiple,US-born,115000.0,0.0
+79951,1,"FT, degree-related",375.1666,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,58000.0,0.0
+80068,1,"FT, degree-related",74.2546,Master's,CS,2018,5,1,20,0,1.0,Computer/math,Bachelor's,Male,White,US-born,93000.0,0.0
+80174,1,"FT, degree-related",891.5861,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,103000.0,0.0
+80231,1,"FT, degree-related",53.8084,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,110000.0,0.0
+80246,1,"FT, degree-related",160.0433,Master's,CS,2019,4,1,24,1,,No BA record,Graduate,Male,Asian,Foreign-born,150000.0,0.0
+80254,1,"FT, degree-related",119.7422,Master's,CS,2019,4,1,24,1,,No BA record,Graduate,Female,Asian,Foreign-born,150000.0,1.0
+80265,1,"FT, degree-related",148.2397,Master's,CS,2018,5,1,21,1,,No BA record,Graduate,Male,Asian,Foreign-born,104000.0,1.0
+80308,0,"FT, not related",248.5737,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,54000.0,0.0
+80318,0,Part-time,361.0312,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,160000.0,1.0
+80332,1,"FT, degree-related",140.6485,Master's,CS,2019,4,1,18,0,1.0,Computer/math,Graduate,Male,Asian,US-born,200000.0,0.0
+80333,1,"FT, degree-related",136.4023,Master's,CS,2020,3,1,24,0,2.0,Other field,Below bachelor's,Female,Asian,Foreign-born,185000.0,1.0
+80361,1,"FT, degree-related",162.5897,Master's,CS,2019,4,1,23,1,,No BA record,Graduate,Male,Asian,Foreign-born,105000.0,0.0
+80364,1,"FT, degree-related",469.1901,Bachelor's,Stats/OR/Applied math,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,150000.0,0.0
+80367,1,"FT, degree-related",826.3119,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,140000.0,1.0
+80386,1,"FT, degree-related",410.3717,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,70000.0,1.0
+80478,0,"FT, not related",5267.6874,Bachelor's,CS,2021,2,1,27,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,72000.0,1.0
+80491,1,"FT, degree-related",65.0872,Master's,CS,2019,4,1,42,0,20.0,Other field,Below bachelor's,Male,Hispanic,US-born,125000.0,0.0
+80550,1,"FT, degree-related",286.148,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,170000.0,1.0
+80580,0,Unemployed,737.5684,Bachelor's,Stats/OR/Applied math,2020,3,1,23,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,,
+80581,0,"FT, not related",344.8882,Bachelor's,Stats/OR/Applied math,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,45000.0,0.0
+80586,1,"FT, degree-related",528.2984,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,91373.0,0.0
+80632,1,"FT, degree-related",1031.8491,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,69500.0,0.0
+80644,1,"FT, degree-related",602.28,Bachelor's,CS,2020,3,1,38,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,150000.0,0.0
+80666,1,"FT, degree-related",293.8624,Master's,CS,2018,5,1,22,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,125000.0,0.0
+80724,1,"FT, degree-related",91.9028,Master's,CS,2021,2,1,23,0,4.0,Computer/math,Graduate,Female,White,US-born,30000.0,0.0
+80735,1,"FT, degree-related",95.0056,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,250000.0,1.0
+80758,1,"FT, degree-related",705.5651,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,120000.0,0.0
+80766,1,"FT, degree-related",4333.0832,Bachelor's,CS,2020,3,1,23,0,0.0,Computer/math,Graduate,Male,White,US-born,220000.0,1.0
+80791,1,"FT, degree-related",91.6473,Master's,CS,2019,4,1,24,0,4.0,Engineering,Bachelor's,Male,Asian,Foreign-born,158500.0,1.0
+80796,1,"FT, degree-related",198.3581,Master's,CS,2019,4,1,21,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,200000.0,0.0
+80812,1,"FT, degree-related",87.6069,Master's,CS,2020,3,1,23,0,3.0,Engineering,Graduate,Male,Asian,Foreign-born,156000.0,0.0
+80854,1,"FT, degree-related",149.818,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,99640.0,1.0
+80874,1,"FT, degree-related",104.3122,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,90000.0,1.0
+80907,1,"FT, degree-related",496.9711,Bachelor's,Stats/OR/Applied math,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,90000.0,1.0
+80961,1,"FT, degree-related",4543.3418,Bachelor's,CS,2021,2,1,24,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,146500.0,0.0
+80980,0,Unemployed,522.0498,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,,
+80986,1,"FT, degree-related",857.4043,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,125000.0,0.0
+80997,1,"FT, degree-related",741.8085,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,68000.0,0.0
+81040,1,"FT, degree-related",412.0974,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,US-born,90000.0,0.0
+81062,1,"FT, degree-related",379.5135,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,35000.0,0.0
+81128,1,"FT, degree-related",315.1984,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,130000.0,1.0
+81136,1,"FT, degree-related",519.3067,Master's,CS,2018,5,1,20,0,2.0,Engineering,Bachelor's,Male,Asian,Foreign-born,110000.0,0.0
+81143,1,"FT, degree-related",858.3369,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,75000.0,1.0
+81147,1,"FT, degree-related",986.1451,Master's,CS,2022,1,1,52,0,23.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,204000.0,0.0
+81170,1,"FT, degree-related",274.2895,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,68000.0,0.0
+81299,0,"FT, not related",76.7179,Master's,CS,2018,5,1,34,0,2.0,Computer/math,Graduate,Female,Black,US-born,134416.0,0.0
+81324,1,"FT, degree-related",175.9233,Master's,CS,2021,2,1,20,0,1.0,Computer/math,Graduate,Female,White,Foreign-born,87500.0,0.0
+81330,1,"FT, degree-related",112.7743,Master's,CS,2021,2,1,22,0,3.0,Other field,Graduate,Female,Asian,Foreign-born,65000.0,1.0
+81333,1,"FT, degree-related",367.4069,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,92000.0,1.0
+81373,1,"FT, degree-related",63.249,Master's,CS,2020,3,1,24,0,5.0,Engineering,Below bachelor's,Male,Hispanic,US-born,182000.0,1.0
+81377,1,"FT, degree-related",36.0912,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,164900.0,0.0
+81380,1,"FT, degree-related",227.8827,Master's,CS,2020,3,1,20,0,0.0,Engineering,Graduate,Female,White,US-born,142800.0,0.0
+81422,1,"FT, degree-related",914.7681,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,89000.0,1.0
+81431,0,Unemployed,123.8865,Master's,CS,2018,5,1,47,1,,No BA record,Below bachelor's,Female,Black,US-born,,
+81512,0,Part-time,589.5055,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,12000.0,0.0
+81520,1,"FT, degree-related",64.2253,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,87000.0,0.0
+81681,1,"FT, degree-related",371.2717,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,58000.0,0.0
+81748,1,"FT, degree-related",58.0399,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,151000.0,1.0
+81756,0,Part-time,87.2883,Master's,Stats/OR/Applied math,2020,3,1,22,0,3.0,Other field,Below bachelor's,Male,Asian,Foreign-born,75000.0,0.0
+81823,1,"FT, degree-related",446.0141,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Other/multiple,US-born,86500.0,1.0
+81827,1,"FT, degree-related",189.4833,Master's,CS,2018,5,1,23,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,204000.0,1.0
+81889,1,"FT, degree-related",365.811,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,70000.0,0.0
+81917,1,"FT, degree-related",343.9039,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,75000.0,0.0
+82015,1,"FT, degree-related",418.7628,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,96400.0,0.0
+82033,1,"FT, degree-related",32.3377,Master's,CS,2021,2,1,25,0,6.0,Other field,Below bachelor's,Male,White,US-born,50000.0,0.0
+82044,1,"FT, degree-related",37.6173,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,116000.0,1.0
+82048,1,"FT, degree-related",398.3416,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,75000.0,0.0
+82058,0,Unemployed,552.8638,Master's,CS,2022,1,1,22,0,3.0,Computer/math,Graduate,Male,White,US-born,,
+82077,1,"FT, degree-related",473.1031,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,94500.0,0.0
+82153,1,"FT, degree-related",25.499,Master's,CS,2019,4,1,25,0,5.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,63000.0,1.0
+82155,1,"FT, degree-related",69.4812,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,59000.0,1.0
+82181,1,"FT, degree-related",327.869,Master's,CS,2022,1,1,24,0,5.0,Computer/math,Bachelor's,Male,White,US-born,195000.0,0.0
+82219,1,"FT, degree-related",151.2271,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,110000.0,1.0
+82288,1,"FT, degree-related",1900.7359,Bachelor's,CS,2018,5,1,42,0,0.0,Computer/math,Bachelor's,Male,White,US-born,212000.0,0.0
+82313,1,"FT, degree-related",1564.2784,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Female,White,Foreign-born,117700.0,1.0
+82338,1,"FT, degree-related",137.8566,Master's,Stats/OR/Applied math,2020,3,1,25,0,3.0,Engineering,Bachelor's,Male,White,Foreign-born,90000.0,0.0
+82343,0,Part-time,266.4367,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,17000.0,0.0
+82393,1,"FT, degree-related",623.3287,Master's,CS,2019,4,1,37,0,4.0,Other field,Below bachelor's,Female,White,Foreign-born,137000.0,1.0
+82395,1,"FT, degree-related",34.4383,Master's,CS,2022,1,1,58,0,15.0,Other field,Below bachelor's,Male,Hispanic,US-born,148000.0,0.0
+82427,1,"FT, degree-related",184.4953,Master's,CS,2018,5,1,21,1,,No BA record,Graduate,Male,Asian,US-born,146000.0,0.0
+82431,1,"FT, degree-related",136.524,Master's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,200000.0,1.0
+82432,1,"FT, degree-related",44.2826,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,White,Foreign-born,827838.0,1.0
+82437,1,"FT, degree-related",829.982,Bachelor's,CS,2019,4,1,31,0,8.0,Other field,Graduate,Male,White,US-born,126000.0,1.0
+82454,1,"FT, degree-related",1133.0472,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,130000.0,0.0
+82467,1,"FT, degree-related",112.7707,Master's,CS,2018,5,1,21,0,1.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,165100.0,1.0
+82468,1,"FT, degree-related",171.4165,Master's,CS,2018,5,0,21,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,25000.0,0.0
+82472,1,"FT, degree-related",289.782,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,156000.0,0.0
+82488,1,"FT, degree-related",163.113,Master's,CS,2019,4,1,22,1,,No BA record,Graduate,Female,Asian,US-born,180000.0,1.0
+82542,0,"FT, not related",1811.3162,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,18000.0,0.0
+82594,1,"FT, degree-related",550.6869,Master's,CS,2021,2,1,20,0,1.0,Computer/math,Graduate,Male,Asian,Foreign-born,27000.0,0.0
+82599,0,Part-time,550.6869,Master's,CS,2020,3,0,22,0,2.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,36000.0,0.0
+82632,0,"FT, not related",367.0068,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,29120.0,0.0
+82653,1,"FT, degree-related",73.9292,Bachelor's,Stats/OR/Applied math,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,85000.0,0.0
+82709,1,"FT, degree-related",65.8186,Master's,CS,2021,2,1,24,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,168000.0,0.0
+82730,1,"FT, degree-related",49.4858,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,190000.0,0.0
+82734,1,"FT, degree-related",811.6584,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Not applicable,Male,Asian,US-born,135000.0,0.0
+82746,1,"FT, degree-related",2279.4411,Bachelor's,Stats/OR/Applied math,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,40000.0,0.0
+82828,0,Unemployed,1723.5209,Bachelor's,CS,2020,3,1,27,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,,
+82840,1,"FT, degree-related",143.7854,Master's,Stats/OR/Applied math,2020,3,1,20,0,2.0,Computer/math,Graduate,Female,White,US-born,127000.0,0.0
+82863,1,"FT, degree-related",85.8327,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,125900.0,0.0
+82910,0,Unemployed,1145.4041,Master's,CS,2022,1,1,29,0,10.0,Engineering,Bachelor's,Female,Asian,Foreign-born,,
+82922,1,"FT, degree-related",480.6801,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,110000.0,0.0
+82931,1,"FT, degree-related",331.6615,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,White,US-born,216000.0,1.0
+82943,1,"FT, degree-related",69.0739,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,160000.0,1.0
+82963,1,"FT, degree-related",57.4481,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,192500.0,1.0
+82976,1,"FT, degree-related",864.5676,Bachelor's,Stats/OR/Applied math,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,150000.0,0.0
+83080,1,"FT, degree-related",295.8562,Master's,Stats/OR/Applied math,2018,5,1,23,1,,No BA record,Graduate,Male,Asian,Foreign-born,36000.0,1.0
+83138,1,"FT, degree-related",203.0181,Bachelor's,CS,2021,2,1,18,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,10000.0,1.0
+83157,1,"FT, degree-related",103.2895,Master's,CS,2020,3,1,19,0,1.0,Computer/math,Bachelor's,Male,White,US-born,78000.0,0.0
+83169,1,"FT, degree-related",2826.9038,Bachelor's,CS,2021,2,1,56,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,90000.0,1.0
+83208,1,"FT, degree-related",913.3851,Bachelor's,CS,2019,4,1,30,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,32000.0,0.0
+83241,1,"FT, degree-related",1202.4072,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Graduate,Female,White,US-born,96000.0,1.0
+83295,0,Unemployed,140.3207,Master's,Stats/OR/Applied math,2020,3,1,21,0,1.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,,
+83297,1,"FT, degree-related",183.6725,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,92000.0,1.0
+83353,0,Unemployed,1078.6781,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,,
+83354,1,"FT, degree-related",1278.707,Master's,CS,2022,1,1,23,0,3.0,Other field,Graduate,Male,Other/multiple,US-born,70000.0,0.0
+83373,1,"FT, degree-related",119.4275,Master's,CS,2018,5,1,23,1,,No BA record,Graduate,Female,Asian,Foreign-born,105000.0,0.0
+83387,0,"FT, not related",1063.1469,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,55000.0,0.0
+83513,1,"FT, degree-related",2500.831,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90001.0,1.0
+83556,0,Part-time,70.1886,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,69000.0,0.0
+83571,1,"FT, degree-related",1140.6853,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,85000.0,0.0
+83587,1,"FT, degree-related",157.8418,Master's,CS,2018,5,1,20,1,,No BA record,Graduate,Male,White,US-born,25500.0,1.0
+83604,1,"FT, degree-related",1940.1913,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Graduate,Male,Black,Foreign-born,125000.0,1.0
+83623,0,Part-time,132.6051,Master's,CS,2019,4,1,19,0,0.0,Other field,Graduate,Male,Asian,Foreign-born,37000.0,0.0
+83624,0,Part-time,773.5429,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,15000.0,1.0
+83651,1,"FT, degree-related",354.6442,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,Black,US-born,90000.0,1.0
+83662,1,"FT, degree-related",45.869,Bachelor's,Stats/OR/Applied math,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Female,White,Foreign-born,53000.0,0.0
+83691,1,"FT, degree-related",116.0407,Master's,CS,2020,3,1,23,1,,No BA record,Graduate,Female,Hispanic,US-born,73000.0,0.0
+83710,1,"FT, degree-related",384.5415,Bachelor's,Stats/OR/Applied math,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,30000.0,1.0
+83722,1,"FT, degree-related",575.136,Bachelor's,CS,2020,3,1,23,0,0.0,Computer/math,Graduate,Male,White,US-born,73000.0,0.0
+83766,1,"FT, degree-related",399.5338,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,100000.0,1.0
+83767,1,"FT, degree-related",113.8147,Master's,CS,2021,2,1,25,0,7.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,142000.0,1.0
+83803,1,"FT, degree-related",2623.2406,Bachelor's,CS,2020,3,1,36,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,104000.0,0.0
+83834,1,"FT, degree-related",918.6228,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,81000.0,1.0
+83841,1,"FT, degree-related",682.7517,Bachelor's,CS,2019,4,1,45,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,124000.0,0.0
+83855,1,"FT, degree-related",221.3496,Master's,Stats/OR/Applied math,2021,2,1,21,0,2.0,Other field,Bachelor's,Female,Asian,Foreign-born,90000.0,1.0
+83861,1,"FT, degree-related",44.6835,Master's,Stats/OR/Applied math,2022,1,1,24,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,147000.0,0.0
+83862,1,"FT, degree-related",678.7013,Bachelor's,CS,2018,5,1,26,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,80000.0,0.0
+83865,1,"FT, degree-related",317.0458,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Female,Asian,US-born,171000.0,0.0
+83925,1,"FT, degree-related",34.2163,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,150000.0,0.0
+83928,0,"FT, not related",597.9399,Master's,CS,2021,2,1,36,0,15.0,Other field,Bachelor's,Male,Black,Foreign-born,40000.0,0.0
+83967,1,"FT, degree-related",1118.1397,Master's,CS,2021,2,1,21,0,1.0,Computer/math,Graduate,Female,Hispanic,US-born,65000.0,0.0
+84034,1,"FT, degree-related",138.6065,Master's,CS,2020,3,1,20,0,1.0,Computer/math,Bachelor's,Male,White,US-born,127000.0,1.0
+84105,0,Unemployed,267.7253,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,,
+84167,1,"FT, degree-related",119.0378,Master's,CS,2020,3,1,21,0,2.0,Engineering,Graduate,Male,Asian,Foreign-born,170.0,0.0
+84188,1,"FT, degree-related",644.057,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,65000.0,1.0
+84194,1,"FT, degree-related",157.5388,Master's,CS,2020,3,1,22,0,4.0,Other field,Graduate,Male,Asian,Foreign-born,30000.0,0.0
+84207,1,"FT, degree-related",480.1589,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,50000.0,0.0
+84271,1,"FT, degree-related",130.3059,Master's,CS,2020,3,1,21,0,1.0,Computer/math,Bachelor's,Male,White,US-born,95000.0,0.0
+84316,1,"FT, degree-related",454.3268,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,75000.0,1.0
+84325,1,"FT, degree-related",139.805,Master's,CS,2020,3,1,19,0,1.0,Computer/math,Bachelor's,Female,White,US-born,115000.0,1.0
+84330,1,"FT, degree-related",240.5004,Bachelor's,CS,2019,4,1,52,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,94386.0,1.0
+84335,1,"FT, degree-related",342.0494,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,45000.0,0.0
+84336,1,"FT, degree-related",2209.9175,Master's,Stats/OR/Applied math,2018,5,1,34,0,14.0,Engineering,Bachelor's,Male,White,US-born,127000.0,1.0
+84348,1,"FT, degree-related",37.8731,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,60000.0,1.0
+84361,0,"FT, not related",316.5567,Bachelor's,CS,2019,4,1,35,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,64000.0,0.0
+84379,1,"FT, degree-related",251.2522,Master's,CS,2020,3,1,22,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,110000.0,1.0
+84389,0,Unemployed,38.2777,Master's,CS,2022,1,1,21,0,3.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,,
+84392,1,"FT, degree-related",409.3644,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,85000.0,1.0
+84396,1,"FT, degree-related",4208.7903,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,97800.0,0.0
+84419,1,"FT, degree-related",666.1968,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,72000.0,0.0
+84443,0,Part-time,76.1882,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,66000.0,0.0
+84452,1,"FT, degree-related",102.1667,Master's,Stats/OR/Applied math,2020,3,1,22,0,3.0,Engineering,Graduate,Male,White,US-born,30000.0,0.0
+84477,1,"FT, degree-related",854.9808,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,82000.0,1.0
+84481,1,"FT, degree-related",178.0678,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,100000.0,1.0
+84506,1,"FT, degree-related",160.824,Master's,Stats/OR/Applied math,2019,4,1,21,1,,No BA record,Below bachelor's,Male,Hispanic,US-born,55000.0,0.0
+84525,1,"FT, degree-related",81.8535,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,120000.0,0.0
+84534,1,"FT, degree-related",473.8221,Master's,CS,2021,2,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,110000.0,1.0
+84543,1,"FT, degree-related",29.0799,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Hispanic,Foreign-born,93000.0,0.0
+84558,1,"FT, degree-related",711.7642,Bachelor's,CS,2020,3,1,28,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,87000.0,0.0
+84565,1,"FT, degree-related",4078.5812,Bachelor's,CS,2020,3,1,38,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,250000.0,1.0
+84588,1,"FT, degree-related",111.168,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,120000.0,0.0
+84589,1,"FT, degree-related",354.0166,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,100000.0,1.0
+84646,1,"FT, degree-related",891.5861,Bachelor's,CS,2020,3,1,20,0,0.0,Other field,Bachelor's,Male,White,US-born,85000.0,0.0
+84648,1,"FT, degree-related",174.2778,Master's,CS,2020,3,1,21,0,1.0,Computer/math,Graduate,Male,Asian,Foreign-born,0.0,1.0
+84652,1,"FT, degree-related",157.2105,Master's,Stats/OR/Applied math,2019,4,1,24,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,190000.0,0.0
+84653,1,"FT, degree-related",114.1809,Master's,CS,2020,3,1,20,0,1.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,134000.0,1.0
+84662,1,"FT, degree-related",30.5338,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,111000.0,0.0
+84675,0,"FT, not related",608.3632,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,20000.0,0.0
+84746,0,"FT, not related",76.8508,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,30000.0,0.0
+84797,1,"FT, degree-related",240.3011,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,79471.0,0.0
+84830,1,"FT, degree-related",334.1948,Master's,CS,2020,3,1,23,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,190000.0,0.0
+84844,1,"FT, degree-related",132.3047,Master's,CS,2020,3,1,24,0,5.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,160000.0,1.0
+84853,1,"FT, degree-related",1031.2047,Bachelor's,CS,2021,2,1,18,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,170000.0,1.0
+84861,1,"FT, degree-related",100.9752,Master's,CS,2019,4,1,20,1,,No BA record,Below bachelor's,Female,Hispanic,US-born,161000.0,1.0
+85102,1,"FT, degree-related",151.5787,Master's,CS,2020,3,1,20,0,1.0,Computer/math,Below bachelor's,Female,Asian,US-born,156000.0,0.0
+85114,1,"FT, degree-related",177.2273,Master's,CS,2021,2,1,21,0,2.0,Other field,Graduate,Male,Asian,Foreign-born,130000.0,1.0
+85122,1,"FT, degree-related",173.4847,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,103000.0,0.0
+85125,1,"FT, degree-related",119.619,Master's,CS,2020,3,1,20,0,1.0,Engineering,Bachelor's,Female,Asian,Foreign-born,150000.0,0.0
+85127,1,"FT, degree-related",485.6621,Master's,CS,2020,3,1,23,0,3.0,Computer/math,Graduate,Male,Asian,Foreign-born,100000.0,0.0
+85152,0,"FT, not related",2021.4008,Bachelor's,Stats/OR/Applied math,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,55000.0,0.0
+85154,1,"FT, degree-related",167.2033,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,139500.0,1.0
+85240,1,"FT, degree-related",326.1729,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,90000.0,1.0
+85263,1,"FT, degree-related",723.4629,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,109000.0,1.0
+85298,1,"FT, degree-related",393.9505,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Not applicable,Male,White,US-born,25000.0,1.0
+85323,1,"FT, degree-related",56.2979,Master's,CS,2021,2,1,26,0,3.0,Computer/math,Bachelor's,Male,Hispanic,US-born,115000.0,0.0
+85346,1,"FT, degree-related",1939.2242,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Female,Hispanic,Foreign-born,75000.0,0.0
+85349,0,Part-time,72.0953,Master's,CS,2018,5,1,23,0,1.0,Other field,Below bachelor's,Male,White,US-born,24000.0,1.0
+85352,1,"FT, degree-related",86.9977,Master's,CS,2022,1,1,22,0,3.0,Computer/math,Graduate,Male,Hispanic,US-born,30000.0,0.0
+85363,0,Part-time,244.9678,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,32000.0,1.0
+85374,1,"FT, degree-related",47.5008,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,146500.0,0.0
+85393,1,"FT, degree-related",598.212,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,51579.0,0.0
+85419,1,"FT, degree-related",221.3437,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,53000.0,1.0
+85471,0,Part-time,47.0715,Master's,Stats/OR/Applied math,2018,5,0,20,1,,No BA record,Graduate,Male,Asian,Foreign-born,24000.0,1.0
+85506,1,"FT, degree-related",1268.1284,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,80000.0,0.0
+85512,1,"FT, degree-related",349.9939,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,128058.0,0.0
+85532,1,"FT, degree-related",72.029,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,86818.0,1.0
+85541,1,"FT, degree-related",196.1253,Master's,Stats/OR/Applied math,2021,2,1,23,0,4.0,Engineering,Bachelor's,Female,White,US-born,100000.0,0.0
+85572,1,"FT, degree-related",537.4713,Master's,CS,2021,2,1,35,0,14.0,Computer/math,Graduate,Male,Asian,Foreign-born,152000.0,0.0
+85596,1,"FT, degree-related",206.6534,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,52000.0,1.0
+85619,1,"FT, degree-related",71.6839,Master's,CS,2019,4,1,26,0,5.0,Other field,Graduate,Male,White,US-born,149000.0,0.0
+85634,1,"FT, degree-related",468.282,Bachelor's,CS,2020,3,1,26,0,0.0,Computer/math,Graduate,Male,White,US-born,37500.0,0.0
+85641,0,Unemployed,271.2212,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,,
+85671,1,"FT, degree-related",606.2261,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Not applicable,Male,White,US-born,68000.0,0.0
+85678,1,"FT, degree-related",130.8527,Master's,CS,2022,1,1,24,0,5.0,Computer/math,Graduate,Female,Black,US-born,97000.0,0.0
+85681,1,"FT, degree-related",51.3965,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,65000.0,0.0
+85757,1,"FT, degree-related",231.6532,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,140000.0,1.0
+85767,1,"FT, degree-related",286.486,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,165000.0,1.0
+85772,1,"FT, degree-related",882.9427,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,75000.0,0.0
+85843,1,"FT, degree-related",389.6369,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,70000.0,1.0
+85853,1,"FT, degree-related",215.5959,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,85000.0,0.0
+85888,1,"FT, degree-related",558.0668,Bachelor's,CS,2019,4,0,19,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,43680.0,0.0
+85918,1,"FT, degree-related",280.1417,Bachelor's,CS,2018,5,1,21,0,0.0,Computer/math,Not applicable,Male,White,US-born,120000.0,0.0
+85928,1,"FT, degree-related",4141.6138,Bachelor's,CS,2018,5,1,22,0,0.0,Computer/math,Below bachelor's,Male,Other/multiple,US-born,71000.0,0.0
+85955,1,"FT, degree-related",312.6148,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,53414.0,0.0
+85980,1,"FT, degree-related",28.9248,Master's,CS,2018,5,1,23,0,4.0,Other field,Bachelor's,Female,White,US-born,100000.0,1.0
+86018,0,"FT, not related",418.8149,Bachelor's,Stats/OR/Applied math,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,70000.0,0.0
+86060,1,"FT, degree-related",73.5147,Master's,CS,2019,4,1,22,0,2.0,Computer/math,Graduate,Male,White,US-born,112500.0,1.0
+86098,1,"FT, degree-related",67.0963,Master's,CS,2018,5,1,22,1,,No BA record,Graduate,Male,Hispanic,US-born,214000.0,0.0
+86121,1,"FT, degree-related",248.8259,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,Asian,US-born,165000.0,1.0
+86125,1,"FT, degree-related",544.8489,Bachelor's,Stats/OR/Applied math,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,125000.0,0.0
+86135,1,"FT, degree-related",805.2026,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,130000.0,0.0
+86138,1,"FT, degree-related",788.5628,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,140000.0,1.0
+86146,1,"FT, degree-related",320.3634,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,60000.0,0.0
+86158,1,"FT, degree-related",427.986,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,103000.0,0.0
+86159,1,"FT, degree-related",74.8335,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,70000.0,1.0
+86162,1,"FT, degree-related",281.6931,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,70500.0,0.0
+86230,0,Part-time,1215.4674,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,20000.0,0.0
+86254,0,Part-time,33.7598,Bachelor's,Stats/OR/Applied math,2019,4,0,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,27000.0,0.0
+86268,1,"FT, degree-related",572.7975,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,98797.0,0.0
+86408,1,"FT, degree-related",372.4107,Master's,CS,2022,1,1,23,0,4.0,Computer/math,Graduate,Male,Asian,Foreign-born,34000.0,0.0
+86443,0,"FT, not related",89.2456,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,30200.0,0.0
+86479,1,"FT, degree-related",443.145,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,105000.0,0.0
+86568,1,"FT, degree-related",1219.0117,Master's,CS,2020,3,1,33,0,2.0,Computer/math,Below bachelor's,Male,White,US-born,97000.0,0.0
+86612,1,"FT, degree-related",1384.2205,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,101000.0,1.0
+86711,1,"FT, degree-related",70.7163,Master's,Stats/OR/Applied math,2021,2,1,29,0,6.0,Other field,Below bachelor's,Male,Hispanic,US-born,125000.0,0.0
+86720,1,"FT, degree-related",1199.0857,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,95400.0,0.0
+86774,1,"FT, degree-related",449.287,Bachelor's,Stats/OR/Applied math,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,85000.0,1.0
+86779,1,"FT, degree-related",422.2484,Master's,CS,2022,1,1,20,0,1.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,70000.0,1.0
+86800,0,"FT, not related",1363.2367,Bachelor's,CS,2018,5,1,34,0,0.0,Computer/math,Graduate,Male,Black,Foreign-born,125000.0,0.0
+86805,1,"FT, degree-related",121.9535,Master's,CS,2022,1,1,36,0,17.0,Other field,Graduate,Male,Hispanic,US-born,133386.0,0.0
+86810,1,"FT, degree-related",97.0938,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Female,White,Foreign-born,170000.0,0.0
+86815,1,"FT, degree-related",85.2706,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,37500.0,0.0
+86819,0,"FT, not related",546.6777,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,36677.0,0.0
+86830,1,"FT, degree-related",207.9311,Master's,CS,2019,4,1,22,0,2.0,Engineering,Below bachelor's,Female,Asian,Foreign-born,130000.0,0.0
+86836,1,"FT, degree-related",133.0463,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,139400.0,0.0
+86840,1,"FT, degree-related",126.8786,Master's,CS,2021,2,1,22,0,3.0,Other field,Graduate,Female,White,US-born,119000.0,0.0
+86845,1,"FT, degree-related",363.9951,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,Black,US-born,132140.0,1.0
+86867,1,"FT, degree-related",77.7692,Master's,CS,2020,3,1,24,0,5.0,Computer/math,Below bachelor's,Male,Asian,US-born,143000.0,0.0
+86941,0,Unemployed,93.3999,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,,
+86987,1,"FT, degree-related",34.4558,Master's,CS,2021,2,1,38,0,8.0,Other field,Bachelor's,Male,Black,US-born,110000.0,0.0
+87013,1,"FT, degree-related",166.3741,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,118000.0,0.0
+87037,1,"FT, degree-related",433.518,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,115000.0,1.0
+87040,1,"FT, degree-related",124.3725,Master's,CS,2022,1,1,48,0,28.0,Engineering,Bachelor's,Male,Hispanic,US-born,105000.0,0.0
+87045,1,"FT, degree-related",202.2531,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,85000.0,0.0
+87075,1,"FT, degree-related",598.212,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,140000.0,0.0
+87079,0,Unemployed,267.5957,Master's,CS,2020,3,0,21,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,,
+87102,1,"FT, degree-related",476.6459,Master's,CS,2022,1,1,20,0,1.0,Computer/math,Graduate,Female,White,Foreign-born,135000.0,0.0
+87118,1,"FT, degree-related",91.6158,Master's,CS,2018,5,1,22,0,2.0,Other field,Below bachelor's,Female,Hispanic,US-born,94000.0,0.0
+87128,1,"FT, degree-related",4684.4577,Bachelor's,CS,2020,3,1,26,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,85000.0,0.0
+87163,1,"FT, degree-related",279.7492,Master's,CS,2020,3,1,25,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,88000.0,1.0
+87166,1,"FT, degree-related",182.6382,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,96200.0,1.0
+87213,1,"FT, degree-related",696.3786,Master's,CS,2022,1,1,30,0,4.0,Other field,Below bachelor's,Female,Asian,Foreign-born,85000.0,1.0
+87230,1,"FT, degree-related",836.7043,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,80000.0,1.0
+87289,1,"FT, degree-related",1206.065,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,180000.0,0.0
+87346,1,"FT, degree-related",280.2536,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,White,US-born,149000.0,0.0
+87356,1,"FT, degree-related",85.9066,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,125000.0,0.0
+87405,1,"FT, degree-related",727.4482,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,78636.0,0.0
+87435,1,"FT, degree-related",176.9399,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Black,US-born,111000.0,1.0
+87445,1,"FT, degree-related",1112.9479,Bachelor's,Stats/OR/Applied math,2021,2,1,20,0,0.0,Computer/math,Bachelor's,Female,White,US-born,83500.0,0.0
+87455,0,Part-time,2034.6599,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,24000.0,0.0
+87472,1,"FT, degree-related",50.7563,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,105625.0,0.0
+87518,1,"FT, degree-related",2115.9672,Bachelor's,Stats/OR/Applied math,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,Black,US-born,30000.0,0.0
+87523,1,"FT, degree-related",487.9826,Bachelor's,Stats/OR/Applied math,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,52000.0,0.0
+87538,1,"FT, degree-related",110.1849,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,81000.0,0.0
+87554,1,"FT, degree-related",1781.4161,Master's,CS,2018,5,1,25,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,125000.0,1.0
+87594,0,"FT, not related",138.7827,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,42707.0,0.0
+87762,1,"FT, degree-related",89.1673,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,120000.0,0.0
+87779,1,"FT, degree-related",313.3237,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,62000.0,1.0
+87832,1,"FT, degree-related",103.8296,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,95000.0,1.0
+87833,0,Unemployed,284.8046,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Female,Asian,US-born,,
+87888,1,"FT, degree-related",227.1314,Master's,CS,2022,1,1,22,0,3.0,Other field,Graduate,Male,Black,US-born,827838.0,0.0
+87923,1,"FT, degree-related",58.6435,Bachelor's,CS,2020,3,1,20,0,1.0,Other field,Graduate,Female,Asian,Foreign-born,88000.0,0.0
+87933,1,"FT, degree-related",72.0606,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Female,White,Foreign-born,72000.0,1.0
+87943,1,"FT, degree-related",147.9941,Master's,CS,2019,4,1,23,0,4.0,Other field,Bachelor's,Female,Black,US-born,150000.0,0.0
+88003,1,"FT, degree-related",149.7281,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Not applicable,Male,Asian,Foreign-born,68000.0,0.0
+88014,1,"FT, degree-related",123.318,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,135000.0,1.0
+88047,1,"FT, degree-related",388.1817,Bachelor's,Stats/OR/Applied math,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,107000.0,1.0
+88053,1,"FT, degree-related",277.0952,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,73000.0,0.0
+88056,1,"FT, degree-related",167.2829,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,Black,US-born,78000.0,0.0
+88112,1,"FT, degree-related",83.8179,Master's,Stats/OR/Applied math,2020,3,1,32,0,13.0,Other field,Graduate,Male,Hispanic,US-born,194565.0,0.0
+88146,0,"FT, not related",406.748,Bachelor's,Stats/OR/Applied math,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,38000.0,0.0
+88241,1,"FT, degree-related",44.9965,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,130000.0,0.0
+88255,1,"FT, degree-related",358.2516,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,170000.0,0.0
+88256,0,Part-time,210.7387,Master's,CS,2020,3,1,22,0,3.0,Engineering,Graduate,Male,Asian,Foreign-born,30000.0,1.0
+88268,1,"FT, degree-related",96.5709,Master's,CS,2021,2,1,24,0,5.0,Engineering,Graduate,Female,Asian,Foreign-born,130000.0,0.0
+88385,1,"FT, degree-related",330.7992,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,67000.0,0.0
+88399,1,"FT, degree-related",650.8322,Master's,CS,2019,4,0,22,1,,No BA record,Bachelor's,Male,White,Foreign-born,230000.0,0.0
+88403,1,"FT, degree-related",156.1734,Master's,CS,2019,4,1,20,0,1.0,Engineering,Graduate,Female,Asian,Foreign-born,238000.0,0.0
+88431,0,"FT, not related",456.8449,Bachelor's,CS,2019,4,1,32,0,0.0,Computer/math,Graduate,Male,Black,Foreign-born,28000.0,0.0
+88513,1,"FT, degree-related",213.7863,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,115000.0,1.0
+88576,1,"FT, degree-related",891.5861,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,84000.0,0.0
+88732,1,"FT, degree-related",1022.3241,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90000.0,0.0
+88739,1,"FT, degree-related",99.6058,Master's,CS,2022,1,1,25,1,,No BA record,Graduate,Male,Asian,Foreign-born,85000.0,0.0
+88751,1,"FT, degree-related",62.8821,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,62500.0,1.0
+88752,1,"FT, degree-related",790.6151,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,48000.0,1.0
+88802,0,Unemployed,1623.8482,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,,
+88833,1,"FT, degree-related",777.8672,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Not applicable,Female,Black,US-born,36000.0,0.0
+88865,1,"FT, degree-related",303.1237,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Bachelor's,Male,White,Foreign-born,77000.0,0.0
+88901,0,Part-time,297.5544,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,22000.0,0.0
+88939,1,"FT, degree-related",91.6785,Master's,CS,2021,2,1,24,0,5.0,Other field,Below bachelor's,Female,White,US-born,78000.0,0.0
+88950,1,"FT, degree-related",699.9878,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,89000.0,1.0
+88974,1,"FT, degree-related",314.271,Master's,CS,2020,3,1,24,0,2.0,Computer/math,Graduate,Male,White,US-born,85000.0,0.0
+89000,1,"FT, degree-related",217.4909,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,65962.0,1.0
+89024,1,"FT, degree-related",707.0817,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,98000.0,1.0
+89028,1,"FT, degree-related",278.6306,Bachelor's,CS,2019,4,1,42,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,89000.0,1.0
+89090,1,"FT, degree-related",121.1047,Master's,CS,2018,5,1,23,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,350000.0,1.0
+89094,1,"FT, degree-related",1004.6112,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,150000.0,1.0
+89097,1,"FT, degree-related",171.4982,Master's,CS,2019,4,1,20,0,1.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,155000.0,0.0
+89149,1,"FT, degree-related",215.1215,Bachelor's,Stats/OR/Applied math,2019,4,1,20,0,0.0,Computer/math,Graduate,Female,White,US-born,74500.0,1.0
+89233,1,"FT, degree-related",165.6632,Master's,CS,2021,2,1,21,0,2.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,25000.0,0.0
+89253,0,Unemployed,73.0415,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Hispanic,US-born,,
+89270,1,"FT, degree-related",358.6713,Master's,CS,2022,1,1,21,0,2.0,Other field,Graduate,Female,Asian,US-born,130000.0,1.0
+89281,1,"FT, degree-related",331.2567,Master's,CS,2022,1,1,53,0,34.0,Engineering,Bachelor's,Male,Asian,Foreign-born,350000.0,0.0
+89338,1,"FT, degree-related",100.3453,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Graduate,Female,White,Foreign-born,65000.0,0.0
+89347,1,"FT, degree-related",326.1202,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,190000.0,1.0
+89354,1,"FT, degree-related",125.8215,Bachelor's,CS,2019,4,0,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,62000.0,1.0
+89399,0,Part-time,651.8182,Bachelor's,Stats/OR/Applied math,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,12000.0,1.0
+89448,0,Unemployed,4785.4019,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,,
+89451,0,"FT, not related",1129.9343,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,38000.0,0.0
+89486,1,"FT, degree-related",377.003,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,85000.0,0.0
+89492,1,"FT, degree-related",707.0817,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,90000.0,0.0
+89528,1,"FT, degree-related",230.8866,Master's,CS,2021,2,1,22,1,,No BA record,Not applicable,Female,Asian,Foreign-born,50000.0,1.0
+89535,1,"FT, degree-related",112.7283,Master's,CS,2018,5,1,22,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,179000.0,1.0
+89553,0,"FT, not related",204.5776,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,36000.0,0.0
+89570,1,"FT, degree-related",107.6243,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,181000.0,1.0
+89575,1,"FT, degree-related",405.4566,Master's,CS,2020,3,1,21,0,1.0,Computer/math,Graduate,Female,Asian,Foreign-born,188000.0,0.0
+89609,1,"FT, degree-related",120.218,Master's,Stats/OR/Applied math,2021,2,1,20,0,1.0,Other field,Graduate,Male,White,US-born,110000.0,1.0
+89621,1,"FT, degree-related",996.6781,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,128000.0,1.0
+89679,1,"FT, degree-related",151.1876,Master's,CS,2019,4,1,20,1,,No BA record,Bachelor's,Male,White,US-born,90000.0,1.0
+89686,1,"FT, degree-related",141.2697,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,114900.0,0.0
+89731,1,"FT, degree-related",96.5358,Master's,CS,2021,2,1,20,1,,No BA record,Bachelor's,Female,Asian,US-born,64000.0,0.0
+89741,0,"FT, not related",5394.2639,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,41000.0,0.0
+89760,0,"FT, not related",719.0801,Bachelor's,CS,2019,4,1,32,0,0.0,Computer/math,Not applicable,Male,Black,Foreign-born,0.0,0.0
+89782,1,"FT, degree-related",98.6589,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,25124.0,1.0
+89799,1,"FT, degree-related",327.0969,Master's,CS,2021,2,1,20,0,1.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,72000.0,0.0
+89805,1,"FT, degree-related",152.4254,Bachelor's,CS,2020,3,1,22,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,63360.0,0.0
+89816,0,"FT, not related",199.658,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Male,White,Foreign-born,47840.0,0.0
+89821,1,"FT, degree-related",125.9993,Master's,CS,2020,3,1,25,0,2.0,Computer/math,Bachelor's,Male,White,US-born,110000.0,1.0
+89833,0,"FT, not related",1932.2995,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,77000.0,1.0
+89839,1,"FT, degree-related",215.4822,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,113000.0,1.0
+89887,0,Part-time,84.2106,Master's,CS,2020,3,1,23,0,3.0,Engineering,Bachelor's,Male,Asian,US-born,24000.0,0.0
+89925,1,"FT, degree-related",49.5129,Bachelor's,Stats/OR/Applied math,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,86000.0,1.0
+89940,1,"FT, degree-related",283.808,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,98000.0,0.0
+89942,1,"FT, degree-related",96.8515,Master's,CS,2018,5,1,23,0,4.0,Engineering,Below bachelor's,Male,Asian,Foreign-born,155000.0,0.0
+89985,1,"FT, degree-related",212.0455,Master's,CS,2019,4,1,25,0,7.0,Other field,Below bachelor's,Male,White,Foreign-born,80000.0,0.0
+90078,1,"FT, degree-related",454.8049,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,65960.0,1.0
+90100,1,"FT, degree-related",1028.2759,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Female,White,US-born,75000.0,0.0
+90215,1,"FT, degree-related",512.9175,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,130000.0,0.0
+90222,1,"FT, degree-related",228.7244,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,94000.0,0.0
+90248,1,"FT, degree-related",65.9785,Master's,CS,2018,5,1,46,0,27.0,Other field,Graduate,Female,Other/multiple,US-born,154000.0,0.0
+90296,1,"FT, degree-related",699.9878,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,115000.0,1.0
+90314,0,Unemployed,2850.2371,Master's,CS,2022,1,1,29,1,,No BA record,Bachelor's,Female,Asian,Foreign-born,,
+90319,1,"FT, degree-related",1924.5418,Bachelor's,CS,2019,4,1,30,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,116000.0,1.0
+90366,1,"FT, degree-related",672.4828,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,82000.0,0.0
+90462,1,"FT, degree-related",105.8284,Bachelor's,CS,2020,3,1,18,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,172000.0,0.0
+90469,0,Unemployed,4333.7859,Bachelor's,Stats/OR/Applied math,2021,2,1,22,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,,
+90535,1,"FT, degree-related",227.3611,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,77000.0,0.0
+90572,0,Part-time,309.2038,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,44000.0,0.0
+90574,1,"FT, degree-related",476.9452,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,205000.0,1.0
+90605,1,"FT, degree-related",331.8225,Bachelor's,Stats/OR/Applied math,2019,4,1,18,0,0.0,Computer/math,Graduate,Female,White,US-born,88000.0,1.0
+90639,1,"FT, degree-related",303.6971,Master's,CS,2020,3,1,21,1,,No BA record,Graduate,Female,Asian,Foreign-born,156000.0,0.0
+90651,1,"FT, degree-related",156.4763,Master's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,174200.0,0.0
+90661,1,"FT, degree-related",849.1912,Master's,Stats/OR/Applied math,2022,1,1,20,0,1.0,Computer/math,Graduate,Female,Asian,Foreign-born,100000.0,0.0
+90816,0,Unemployed,943.61,Bachelor's,CS,2020,3,0,18,0,0.0,Computer/math,Bachelor's,Female,Asian,Foreign-born,,
+90908,1,"FT, degree-related",74.8154,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,47000.0,0.0
+90928,0,Unemployed,282.873,Bachelor's,CS,2018,5,1,29,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,,
+90944,0,Part-time,138.6039,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,13000.0,0.0
+90968,1,"FT, degree-related",129.6642,Master's,CS,2020,3,1,22,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,70000.0,0.0
+91004,1,"FT, degree-related",485.3114,Master's,CS,2022,1,1,26,0,3.0,Other field,Bachelor's,Female,Black,US-born,70000.0,1.0
+91060,1,"FT, degree-related",331.487,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,91000.0,1.0
+91080,1,"FT, degree-related",41.2822,Master's,CS,2020,3,1,38,0,17.0,Other field,Below bachelor's,Male,Black,US-born,135000.0,0.0
+91137,1,"FT, degree-related",349.9939,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,130000.0,1.0
+91139,1,"FT, degree-related",466.5534,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,119000.0,1.0
+91189,1,"FT, degree-related",76.8268,Master's,CS,2021,2,1,26,0,7.0,Engineering,Graduate,Male,Asian,US-born,130000.0,0.0
+91205,1,"FT, degree-related",192.9827,Master's,CS,2019,4,1,22,1,,No BA record,Not applicable,Male,Asian,Foreign-born,77250.0,0.0
+91221,0,Part-time,531.0428,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,137000.0,1.0
+91222,1,"FT, degree-related",151.0342,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,98351.0,0.0
+91226,1,"FT, degree-related",457.6258,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Not applicable,Male,White,Foreign-born,76000.0,0.0
+91249,1,"FT, degree-related",692.1997,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,68500.0,0.0
+91255,1,"FT, degree-related",88.7639,Master's,CS,2018,5,1,19,0,1.0,Computer/math,Bachelor's,Female,White,US-born,125000.0,0.0
+91259,1,"FT, degree-related",296.5505,Master's,CS,2021,2,1,24,0,3.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,25000.0,1.0
+91297,1,"FT, degree-related",65.9825,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,White,Foreign-born,250000.0,0.0
+91300,0,"FT, not related",145.5327,Bachelor's,Stats/OR/Applied math,2019,4,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,120000.0,1.0
+91310,1,"FT, degree-related",255.7077,Master's,Stats/OR/Applied math,2022,1,1,21,0,2.0,Other field,Bachelor's,Female,Asian,Foreign-born,24000.0,0.0
+91314,1,"FT, degree-related",373.1055,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Female,Asian,US-born,145000.0,0.0
+91315,1,"FT, degree-related",156.4269,Bachelor's,CS,2019,4,0,20,0,0.0,Computer/math,Graduate,Female,Other/multiple,Foreign-born,140000.0,0.0
+91321,1,"FT, degree-related",227.0184,Master's,CS,2018,5,1,21,1,,No BA record,Bachelor's,Male,Asian,Foreign-born,150000.0,1.0
+91327,0,Unemployed,118.7729,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,,
+91328,1,"FT, degree-related",348.1098,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,120000.0,0.0
+91329,1,"FT, degree-related",1138.2503,Bachelor's,CS,2018,5,0,23,0,3.0,Other field,Graduate,Female,White,Foreign-born,170000.0,0.0
+91334,1,"FT, degree-related",22.2159,Master's,CS,2019,4,1,24,0,3.0,Computer/math,Graduate,Male,Hispanic,US-born,155000.0,0.0
+91360,1,"FT, degree-related",265.738,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Bachelor's,Female,White,US-born,56000.0,0.0
+91378,1,"FT, degree-related",80.7429,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,White,US-born,90000.0,0.0
+91423,1,"FT, degree-related",695.9371,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,80000.0,0.0
+91488,1,"FT, degree-related",305.7531,Master's,CS,2020,3,1,20,0,1.0,Computer/math,Graduate,Male,Asian,US-born,180000.0,1.0
+91503,1,"FT, degree-related",78.07,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Female,Other/multiple,Foreign-born,120000.0,0.0
+91526,1,"FT, degree-related",41.3524,Master's,CS,2021,2,1,22,1,,No BA record,Graduate,Female,Asian,Foreign-born,200000.0,1.0
+91527,1,"FT, degree-related",25.4758,Master's,CS,2021,2,1,21,0,2.0,Computer/math,Graduate,Male,Asian,Foreign-born,168800.0,1.0
+91545,1,"FT, degree-related",128.5259,Master's,CS,2020,3,1,23,1,,No BA record,Below bachelor's,Male,Asian,Foreign-born,174000.0,0.0
+91564,1,"FT, degree-related",337.4596,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,US-born,78000.0,0.0
+91595,1,"FT, degree-related",443.1543,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,50000.0,1.0
+91621,1,"FT, degree-related",89.7192,Master's,CS,2020,3,1,25,0,5.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,65000.0,1.0
+91659,0,Unemployed,175.4999,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,,
+91717,0,Unemployed,1304.5489,Bachelor's,CS,2021,2,0,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,,
+91734,1,"FT, degree-related",459.4013,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,Asian,US-born,100000.0,0.0
+91762,1,"FT, degree-related",940.0104,Bachelor's,CS,2019,4,1,32,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,84000.0,0.0
+91827,1,"FT, degree-related",2401.2273,Bachelor's,CS,2020,3,1,29,0,0.0,Computer/math,Bachelor's,Male,Hispanic,Foreign-born,62000.0,1.0
+91829,1,"FT, degree-related",65.5788,Bachelor's,Stats/OR/Applied math,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,93000.0,0.0
+91857,1,"FT, degree-related",993.7082,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Black,US-born,63700.0,1.0
+91865,1,"FT, degree-related",78.2306,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,77400.0,1.0
+91870,0,Part-time,311.4046,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Bachelor's,Male,White,US-born,38000.0,0.0
+91915,1,"FT, degree-related",75.7436,Master's,CS,2020,3,1,18,0,0.0,Computer/math,Bachelor's,Female,Hispanic,US-born,87000.0,1.0
+91948,0,Part-time,207.4081,Master's,CS,2020,3,1,33,0,14.0,Computer/math,Graduate,Male,Black,US-born,0.0,0.0
+92010,1,"FT, degree-related",71.0677,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,85000.0,0.0
+92016,1,"FT, degree-related",744.8914,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,195000.0,0.0
+92057,1,"FT, degree-related",284.718,Master's,CS,2021,2,1,20,0,1.0,Computer/math,Graduate,Male,White,US-born,85000.0,1.0
+92058,1,"FT, degree-related",18.8298,Master's,CS,2022,1,1,26,0,3.0,Engineering,Below bachelor's,Male,Black,US-born,75000.0,1.0
+92087,1,"FT, degree-related",290.5363,Bachelor's,CS,2022,1,1,24,0,5.0,Engineering,Bachelor's,Male,White,US-born,70000.0,1.0
+92088,1,"FT, degree-related",157.4044,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,101000.0,1.0
+92105,0,Unemployed,121.4759,Bachelor's,CS,2021,2,1,23,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,,
+92159,1,"FT, degree-related",166.469,Master's,CS,2018,5,1,21,0,2.0,Computer/math,Bachelor's,Female,Black,US-born,80500.0,0.0
+92217,1,"FT, degree-related",1140.6853,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,116000.0,0.0
+92232,1,"FT, degree-related",54.4451,Master's,CS,2021,2,1,25,0,6.0,Other field,Bachelor's,Female,White,US-born,143000.0,0.0
+92235,0,Part-time,427.167,Master's,CS,2020,3,0,23,0,2.0,Engineering,Bachelor's,Male,Hispanic,Foreign-born,28000.0,1.0
+92242,1,"FT, degree-related",391.8066,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Female,Asian,US-born,113156.0,0.0
+92255,0,"FT, not related",42.8588,Master's,CS,2021,2,1,28,0,8.0,Other field,Graduate,Male,White,US-born,57000.0,0.0
+92330,1,"FT, degree-related",57.1822,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,130000.0,0.0
+92364,1,"FT, degree-related",666.8796,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Female,White,US-born,61000.0,1.0
+92365,0,Part-time,48.081,Bachelor's,Stats/OR/Applied math,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,30000.0,0.0
+92398,1,"FT, degree-related",355.7131,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,90000.0,0.0
+92573,1,"FT, degree-related",349.9939,Bachelor's,CS,2019,4,1,18,0,0.0,Computer/math,Bachelor's,Male,White,US-born,275000.0,0.0
+92587,0,Unemployed,51.2649,Master's,CS,2018,5,1,23,0,4.0,Other field,Bachelor's,Female,White,US-born,,
+92613,0,Part-time,269.4865,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,12000.0,0.0
+92632,1,"FT, degree-related",67.9389,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,105000.0,1.0
+92645,1,"FT, degree-related",218.4322,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Female,Asian,US-born,1350.0,0.0
+92662,1,"FT, degree-related",438.8521,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,69000.0,1.0
+92736,1,"FT, degree-related",381.3469,Master's,CS,2019,4,1,36,0,3.0,Other field,Below bachelor's,Male,White,US-born,107000.0,1.0
+92779,0,Part-time,31.0059,Master's,Stats/OR/Applied math,2019,4,1,21,0,2.0,Other field,Graduate,Male,Asian,Foreign-born,36000.0,0.0
+92783,1,"FT, degree-related",276.4585,Bachelor's,CS,2019,4,1,22,0,0.0,Computer/math,Bachelor's,Male,White,US-born,125000.0,1.0
+92785,0,Part-time,210.7857,Bachelor's,Stats/OR/Applied math,2021,2,1,18,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,8000.0,0.0
+93030,0,Part-time,42.2555,Master's,CS,2018,5,0,21,0,2.0,Computer/math,Graduate,Male,White,Foreign-born,37000.0,0.0
+93034,1,"FT, degree-related",2270.1763,Bachelor's,CS,2019,4,1,23,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,125000.0,0.0
+93073,1,"FT, degree-related",135.0083,Master's,CS,2020,3,1,21,0,1.0,Computer/math,Graduate,Male,White,US-born,0.0,0.0
+93103,1,"FT, degree-related",53.0866,Master's,Stats/OR/Applied math,2019,4,1,23,1,,No BA record,Graduate,Female,Asian,Foreign-born,80000.0,0.0
+93116,1,"FT, degree-related",8502.8559,Bachelor's,CS,2021,2,1,24,0,0.0,Computer/math,Bachelor's,Male,White,US-born,103000.0,1.0
+93119,1,"FT, degree-related",171.9405,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,Foreign-born,76000.0,1.0
+93138,1,"FT, degree-related",370.6487,Bachelor's,CS,2020,3,0,19,0,0.0,Computer/math,Bachelor's,Male,Black,Foreign-born,180000.0,0.0
+93146,1,"FT, degree-related",160.0561,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,166000.0,0.0
+93183,1,"FT, degree-related",480.1589,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,140000.0,0.0
+93212,0,"FT, not related",1265.4624,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Male,Other/multiple,US-born,18000.0,0.0
+93224,0,"FT, not related",142.5143,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Female,White,US-born,31418.0,0.0
+93226,1,"FT, degree-related",59.9725,Master's,Stats/OR/Applied math,2018,5,1,38,1,,No BA record,Not applicable,Male,Hispanic,US-born,76500.0,1.0
+93257,1,"FT, degree-related",230.3176,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Graduate,Male,Asian,US-born,37000.0,1.0
+93260,1,"FT, degree-related",417.8898,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,80000.0,0.0
+93269,1,"FT, degree-related",151.5787,Master's,CS,2020,3,1,20,0,1.0,Computer/math,Below bachelor's,Female,Asian,US-born,175000.0,0.0
+93286,1,"FT, degree-related",48.8065,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,827838.0,1.0
+93293,1,"FT, degree-related",93.8307,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Female,Asian,Foreign-born,62000.0,0.0
+93297,1,"FT, degree-related",234.393,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,100000.0,0.0
+93349,1,"FT, degree-related",84.5719,Master's,Stats/OR/Applied math,2019,4,1,21,0,2.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,94500.0,0.0
+93376,1,"FT, degree-related",361.7523,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,70000.0,0.0
+93405,0,"FT, not related",63.0237,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,62000.0,0.0
+93417,1,"FT, degree-related",1322.5671,Bachelor's,CS,2021,2,1,22,0,0.0,Computer/math,Bachelor's,Male,Other/multiple,US-born,85000.0,0.0
+93421,1,"FT, degree-related",82.0108,Master's,CS,2019,4,1,21,0,2.0,Other field,Bachelor's,Female,Asian,Foreign-born,180000.0,0.0
+93424,1,"FT, degree-related",89.6775,Master's,CS,2018,5,1,21,0,1.0,Engineering,Graduate,Male,Asian,Foreign-born,165000.0,0.0
+93433,1,"FT, degree-related",98.3546,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,75000.0,1.0
+93445,1,"FT, degree-related",407.9657,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Graduate,Male,White,US-born,126000.0,0.0
+93508,1,"FT, degree-related",110.9367,Master's,CS,2018,5,1,19,0,1.0,Computer/math,Graduate,Male,White,US-born,129300.0,1.0
+93510,1,"FT, degree-related",333.0071,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Graduate,Female,White,US-born,112015.0,0.0
+93533,1,"FT, degree-related",1849.4572,Bachelor's,CS,2018,5,1,39,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,120000.0,1.0
+93552,1,"FT, degree-related",1464.7197,Bachelor's,CS,2021,2,1,18,0,0.0,Computer/math,Bachelor's,Male,White,US-born,65000.0,0.0
+93632,1,"FT, degree-related",71.3177,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,Other/multiple,US-born,91534.0,0.0
+93646,1,"FT, degree-related",407.9657,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,159000.0,0.0
+93669,1,"FT, degree-related",56.9156,Master's,CS,2019,4,1,23,1,,No BA record,Graduate,Female,Asian,Foreign-born,85000.0,0.0
+93670,1,"FT, degree-related",130.4396,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,47775.0,1.0
+93691,0,"FT, not related",556.5257,Bachelor's,CS,2019,4,1,49,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,63000.0,0.0
+93816,0,"FT, not related",947.3188,Bachelor's,CS,2021,2,1,21,0,0.0,Computer/math,Below bachelor's,Male,Black,US-born,53000.0,0.0
+93828,1,"FT, degree-related",129.3753,Master's,CS,2020,3,0,21,0,1.0,Computer/math,Graduate,Male,Asian,US-born,130000.0,0.0
+93861,1,"FT, degree-related",563.5794,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Below bachelor's,Female,Asian,Foreign-born,39284.0,0.0
+93911,1,"FT, degree-related",461.8759,Bachelor's,CS,2019,4,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,74000.0,1.0
+93930,1,"FT, degree-related",135.8981,Master's,CS,2018,5,1,21,1,,No BA record,Bachelor's,Male,White,US-born,112000.0,1.0
+93950,1,"FT, degree-related",63.191,Bachelor's,CS,2018,5,1,18,0,0.0,Computer/math,Graduate,Female,Hispanic,US-born,65000.0,0.0
+93953,1,"FT, degree-related",93.9765,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Bachelor's,Male,Hispanic,US-born,82000.0,1.0
+93956,1,"FT, degree-related",285.0998,Bachelor's,CS,2019,4,1,26,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,146000.0,1.0
+93958,1,"FT, degree-related",289.782,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,75000.0,1.0
+93970,1,"FT, degree-related",466.449,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,58000.0,0.0
+93975,1,"FT, degree-related",360.1981,Master's,CS,2020,3,1,23,1,,No BA record,Below bachelor's,Female,Asian,Foreign-born,93000.0,1.0
+93978,1,"FT, degree-related",154.1329,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,93000.0,1.0
+93985,1,"FT, degree-related",77.4532,Bachelor's,CS,2019,4,1,21,0,0.0,Computer/math,Below bachelor's,Female,Black,US-born,85000.0,0.0
+94128,1,"FT, degree-related",447.9011,Bachelor's,CS,2018,5,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,122000.0,0.0
+94146,1,"FT, degree-related",674.9192,Bachelor's,CS,2020,3,1,21,0,0.0,Computer/math,Below bachelor's,Male,Asian,US-born,42000.0,1.0
+94166,1,"FT, degree-related",508.7841,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Female,Hispanic,US-born,100000.0,0.0
+94183,1,"FT, degree-related",347.7396,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Below bachelor's,Male,White,US-born,55000.0,0.0
+94271,1,"FT, degree-related",113.4346,Master's,CS,2020,3,1,46,0,6.0,Computer/math,Below bachelor's,Male,Black,US-born,115000.0,0.0
+94285,1,"FT, degree-related",986.9186,Bachelor's,CS,2021,2,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,145000.0,0.0
+94296,1,"FT, degree-related",557.9201,Bachelor's,CS,2020,3,1,19,0,0.0,Computer/math,Bachelor's,Male,White,US-born,200000.0,1.0
+94321,0,"FT, not related",155.0401,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Below bachelor's,Male,Hispanic,US-born,56000.0,0.0
+94338,1,"FT, degree-related",355.7131,Bachelor's,CS,2018,5,1,20,0,0.0,Computer/math,Graduate,Male,White,US-born,63800.0,0.0
+94388,1,"FT, degree-related",2932.5525,Bachelor's,CS,2021,2,1,31,0,0.0,Computer/math,Below bachelor's,Male,Black,Foreign-born,45000.0,0.0
+94399,1,"FT, degree-related",74.5896,Master's,Stats/OR/Applied math,2022,1,1,24,0,6.0,Other field,Graduate,Female,White,Foreign-born,30000.0,0.0
+94432,1,"FT, degree-related",132.191,Master's,CS,2020,3,1,24,0,4.0,Computer/math,Bachelor's,Male,Asian,Foreign-born,103000.0,0.0
+94439,1,"FT, degree-related",129.0078,Master's,CS,2019,4,1,22,0,2.0,Engineering,Graduate,Male,Hispanic,US-born,170000.0,0.0
+94471,1,"FT, degree-related",120.5206,Bachelor's,CS,2021,2,1,21,0,1.0,Other field,Bachelor's,Male,Other/multiple,Foreign-born,108000.0,1.0
+94492,1,"FT, degree-related",173.8315,Master's,CS,2020,3,1,44,1,,No BA record,Graduate,Male,Hispanic,US-born,138000.0,1.0
+94502,1,"FT, degree-related",49.4147,Master's,CS,2022,1,1,24,0,4.0,Computer/math,Graduate,Female,Asian,Foreign-born,250000.0,0.0
+94509,1,"FT, degree-related",684.4983,Bachelor's,CS,2021,2,1,19,0,0.0,Computer/math,Bachelor's,Male,Black,US-born,76000.0,1.0
+94525,1,"FT, degree-related",502.5782,Bachelor's,CS,2021,2,0,20,0,0.0,Computer/math,Graduate,Male,Hispanic,Foreign-born,118000.0,1.0
+94527,1,"FT, degree-related",46.1009,Bachelor's,CS,2019,4,1,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,158000.0,0.0
+94528,1,"FT, degree-related",44.7502,Bachelor's,CS,2019,4,0,20,0,0.0,Computer/math,Graduate,Male,Asian,Foreign-born,145000.0,0.0
+94532,1,"FT, degree-related",141.8968,Bachelor's,CS,2020,3,1,20,0,0.0,Computer/math,Below bachelor's,Male,Asian,Foreign-born,65000.0,0.0
+94543,1,"FT, degree-related",260.5318,Bachelor's,Stats/OR/Applied math,2018,5,1,20,0,0.0,Computer/math,Bachelor's,Male,White,US-born,168000.0,1.0
+94556,1,"FT, degree-related",124.0885,Master's,CS,2019,4,1,22,0,2.0,Computer/math,Graduate,Male,White,US-born,827838.0,0.0
