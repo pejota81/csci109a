@@ -18,7 +18,7 @@ Using the NSF **National Survey of College Graduates (NSCG) 2023** public-use mi
 ## Repository Layout & Deliverables
 
 - `cs1090a_ms4_main_group13.ipynb` — Main end-to-end Milestone 4 analysis notebook (EDA, prototype & weight-overlap diagnostics, 19 model/re-balancing configurations across 7 families, 1-SE selection, calibration, held-out test evaluation, permutation importance, fairness audit, and secondary degree comparison).
-- `cs1090a_ms4_report_group13.docx` — Final Milestone 4 report (export to `cs1090a_ms4_report_group13.pdf` for submission).
+- `cs1090a_ms4_report_group13.pdf` / `cs1090a_ms4_report_group13.docx` — Final Milestone 4 report (submission PDF and Word source).
 - `cs1090a_ms4_presentation_group13.pptx` — Final Milestone 4 slide deck (15 slides, aligned with the notebook and report).
 - `archive/` — Earlier Milestone 4 v1 drafts (`cs1090a_ms4_report_group13_v1.docx`, `cs1090a_ms4_presentation_group13_v1.pptx`).
 - `notebooks/nscg_data/nscg_clean.csv` — Cleaned analysis dataset (`n = 1,461`). Raw NSCG archives (`college_grads_2023.zip`, `pcg23Public/`) are gitignored due to GitHub file-size limits and can be re-downloaded/regenerated with `notebooks/milestone2.ipynb`.
