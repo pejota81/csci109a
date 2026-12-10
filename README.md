@@ -51,5 +51,5 @@ pip install -r requirements.txt
 Open `cs1090a_ms4_main_group13.ipynb` in JupyterLab/VS Code and run **Restart Kernel and Run All Cells**, or execute it from the command line at the repository root:
 
 ```bash
-uv run jupyter nbconvert --to notebook --execute --inplace cs1090a_ms4_main_group13.ipynb
+uv run jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 cs1090a_ms4_main_group13.ipynb
 ```
